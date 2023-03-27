@@ -1,4 +1,3 @@
-# Introduction #
 This page provides an introductory glance into what Crow Get It is and what it has to offer.
 
 > This page is incomplete. The following information needs to be fulfilled.
