@@ -2,7 +2,7 @@ For this exercise, fill out the following information. It’s formatted as a scr
 
 > This page is incomplete. The following information needs to be fulfilled.
 
-## Week 4 Sprint: Getting characters to move ##
+## Sprint: Getting characters to move ##
 
 _**Name:**_ Emily Bullock
 
