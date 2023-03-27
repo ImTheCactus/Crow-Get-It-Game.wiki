@@ -1,0 +1,78 @@
+For this exercise, fill out the following information. It’s formatted as a scrum meeting so that they double as minutes and as preparation for the scrums themselves if individuals feel uncomfortable speaking up. Like any and all parts of the game development project - it is assessed. So be sure to provide plenty of detail and provide lots of examples. Include screenshots to illustrate your points clearly. Think of it as an expanded scrum showing your processes!
+
+> This page is incomplete. The following information needs to be fulfilled.
+
+## Week 4 Sprint: Getting characters to move ##
+
+_**Name:**_ Emily Bullock
+
+_**Date Submitted:**_ 26/03/2023
+
+_**What I’ve been working on…**_
+
+This week I started off by sketching the NPCs and player models in my sketch book. In class (the previous week), we had decided that the NPCs would be animal representatives of us devs. Jacinta wanted to be a raccoon, Shiona a fox, Zac a gecko and I opted for a bear.
+
+To start off I decided to model a low-poly bear and learn to rig a quadruped I used my NPC turnaround sketches and imported them into the Maya files. From there, I began to model a rudimentary bear. Afterwards, I started to create joints in the shape of a spine, then forelegs and hindlegs. Next I skinned the rig so now the joints affected the model. I followed this tutorial (https://www.youtube.com/watch?v=Qunol1EYdd8) which was very informative throughout this whole process - particularly in my learning of creating IK controls. The following step was adding said controls which I designed to look the same in the video. I noticed during the tutorial, the guy mentioned skin-weights and so I looked into it.
+
+Which lead me to this brief tutorial (https://www.youtube.com/watch?v=cuaXDkbg4QA), it was here that I learnt what skin weights were and how to change them. Afterwards, I adjusted the skin weights particularly the leg controls which would poorly warp the stomach area of the model. It was there I learnt the importance of adding additional tries around joints so that it warps smoothly. Because the art style is low-poly, it makes the stomach look really bad when posing the bear. It would also help if the legs were more out of the body rather than tucked in directly under the body.
+
+I think in the end I’ll have to redo the bottom half of this model to apply the improvements but for a first time attempt for modelling and rigging a quadruped - I’m quite happy with my job.
+
+
+_**What I’m doing next…**_
+
+This coming week I’ll be working on modelling, texturing and rigging Cawson the crow (Player’s model), while my second priority will be doing the same for Mush the racoon as they’re the first intractable NPC. They will be a part of the first 5 minute experience and introduction to the game. Their quest will teach players the controls and introduce them into the environment.
+
+_**Anything blocking me…**_
+
+At this stage there is nothing blocking me.
+
+***
+
+_**Name:**_ Jacinta Wilson
+
+_**Date Submitted:**_ 26/03/2023
+
+_**What I’ve been working on…**_
+
+This week I was working on the development of the NPCs and the very first fetch quest which would introduce out player to Crow Get It. I created a side profile of Mush the raccoon as it was NPC I created concept art for before the project began. With the fetch quest I have detailed how the player will move through the tutorial phase of the game, letting the player choose if they want to learn mechanics by themselves or explore first.
+
+_**What I’m doing next…**_
+
+Type here...
+
+_**Anything blocking me…**_
+
+***
+
+_**Name:**_ Type here...
+
+_**Date Submitted:**_ Type here...
+
+_**What I’ve been working on…**_
+
+Type here...
+
+_**What I’m doing next…**_
+
+Type here...
+
+_**Anything blocking me…**_
+
+***
+
+_**Name:**_ Type here...
+
+_**Date Submitted:**_ Type here...
+
+_**What I’ve been working on…**_
+
+Type here...
+
+_**What I’m doing next…**_
+
+Type here...
+
+_**Anything blocking me…**_
+
+Type here...
