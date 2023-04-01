@@ -2,17 +2,26 @@ This page provides an insight into the design considerations across the game and
 
 > This page is incomplete. The following information needs to be fulfilled.
 
+## Mood ##
+
+The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you can play when you want to time out. This game is inspired my games that share similar styles to _Animal Crossing: New Horizon_ or any of its predecessors. This particular _Animal Crossing_ influences in aesthetic style whereas the whole franchise influences the play style. 
+
 ## Colour palette ##
 
-Type here...
+To achieve this mood, a creamy palette with warm undertones will work effectively.
 
 ## Tri limitation ##
 
-Type here...
+* Player Model = 2000 Tris
+* NPC Models = 1000 Tris
+* Environment Props = 500 Tris
+* Environment Map = ??? Tris
+
+To best explain the decisions...
 
 ## Shape language ##
 
-Type here...
+Similarly to Animal Crossing, a rounded shape language will be used. However, with the twist of the designs being low-poly. The models and props will not have texture sheet but rather will consist of few flat colours across the tris.
 
 ## Fonts ##
 
