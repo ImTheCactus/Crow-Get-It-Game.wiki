@@ -4,7 +4,9 @@ This page provides an insight into the design considerations across the game and
 
 ## Mood ##
 
-The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you can play when you want to time out. This game is inspired my games that share similar styles to _Animal Crossing: New Horizon_ or any of its predecessors. This particular _Animal Crossing_ influences in aesthetic style whereas the whole franchise influences the play style. 
+The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you can play when you want to time out. This game is inspired my games that share similar styles to _Animal Crossing: New Horizon_ or any of its predecessors. This particular _Animal Crossing_ influences in aesthetic style whereas the whole franchise influences the play style.
+
+![ACNH Night](https://user-images.githubusercontent.com/128340411/229285349-d3802324-6106-4ec7-b31f-bfcc9d737dcd.jpg)
 
 ## Colour palette ##
 
