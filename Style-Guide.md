@@ -2,10 +2,26 @@ This page provides an insight into the design considerations across the game and
 
 > This page is incomplete. The following information needs to be fulfilled.
 
-Things to consider and write about:
-1. Colour palette
-1. Tri limitation
-1. Shape language
-1. Fonts
-1. Logos
-1. Mood-board
+## Colour palette ##
+
+Type here...
+
+## Tri limitation ##
+
+Type here...
+
+## Shape language ##
+
+Type here...
+
+## Fonts ##
+
+Type here...
+
+## Logos ##
+
+Type here...
+
+## Mood-board ##
+
+Type here...
