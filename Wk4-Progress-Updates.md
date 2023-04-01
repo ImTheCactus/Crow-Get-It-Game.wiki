@@ -18,6 +18,11 @@ Which lead me to this brief tutorial (https://www.youtube.com/watch?v=cuaXDkbg4Q
 
 I think in the end I’ll have to redo the bottom half of this model to apply the improvements but for a first time attempt for modelling and rigging a quadruped - I’m quite happy with my job.
 
+![Rig WIP](https://user-images.githubusercontent.com/128340411/229288520-20bf3e6e-f697-4e6f-884d-67b5f02594da.png)
+
+![Shiny Bear Sample](https://user-images.githubusercontent.com/128340411/229288557-85601fcc-f665-43fc-bc94-c37a1d6ec514.jpg)
+
+![Matte Bear Sample](https://user-images.githubusercontent.com/128340411/229288574-c3fe14c1-3d04-41de-bf11-aff2a524f09b.jpg)
 
 _**What I’m doing next…**_
 
