@@ -3,6 +3,7 @@ This page explains and provides examples of how to address bugs for resolving. F
 ## Applicable Labels ##
 
 **Priority** - Importance of the fix.
+
 •	Priority: Low
 
 •	Priority: Medium
