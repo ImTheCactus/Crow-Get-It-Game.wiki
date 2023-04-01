@@ -18,3 +18,6 @@ This page provides an introductory glance into what Crow Get It is and what it h
 1. Shiona Limerick = Environment concept artist & Art lead
 1. Jacinta Wilson = NPC concept artist & Producer as well as Test lead
 1. Zachory Taylor = Coding & Tech lead
+
+### First 5 minute experience ###
+Type here...
