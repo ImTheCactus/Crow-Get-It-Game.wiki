@@ -45,21 +45,25 @@ _**Anything blocking me…**_
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 1/04/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I began working on the basic concepts for Cawsons design, the main character for the game, I started off with some basic sketches of the character. Which I then shared these sketches with Emily, Jacinta, and Zac for approval. Afterwards, I developed a rough 3d digital model on Zbrush using my sketch as a reference to help flush out the character a bit better in a 3D space. This model was then turned into a turnaround via screenshots (front, back, right, left, top and bottom). These were then handed off to Emily so they could help as a general reference to help when she’s modelling the final model for Cawson.
+I also established a group-accessible Pinterest board that anyone in the group can add to that acts as our mood board for the game.
+I also created a basic bird’s eye view concept map for the environment of the game map. This was to help with figuring out the basic layout of the map and allow for changes and improvements to be discussed during our next meeting.
 
 _**What I’m doing next…**_
 
-Type here...
+This week I am going to be working on different ground-level environment concept sketches to help a) flush out the environment a bit better, and b) to help Emily when she begins modelling the environment. 
+I will also be creating a consistency document to help with polycount limits and colour pallets.
+And if I have time, I want to work on potentially flushing out the Queen bee NPC quest.
 
 _**Anything blocking me…**_
 
-***
+Nothing is blocking me at this stage😊
 
 _**Name:**_ Type here...
 
