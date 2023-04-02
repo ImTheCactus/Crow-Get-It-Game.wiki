@@ -4,13 +4,25 @@ For this exercise, fill out the following information. It’s formatted as a scr
 
 ## Sprint: Type here… ##
 
-_**Name:**_ Type here…
+_**Name:**_ Emily Bullock
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 02/04/2023
 
 _**What I’ve been working on…**_
 
-Type here…
+This work I worked on the modelling, texturing and rigging process for two characters - Cawson the crow and Mush the racoon. Cawson's model will be for the player to control and therefore needs better and more in-depth controls for precise animation. This model will be consistently under scrutiny (since it will be in the camera's view at all times) so it's worth putting in the extra time and details to make sure it works regardless of the scenarios. Of the two models I worked on this week, Cawson was the first.
+
+The process of learning model and rig wings was fascinating. I learnt there are so many ways to do it but ultimately (due to low-poly limitations), the best option was to make the wings a solid object rather than many separate feathers like many artists had done. This meant that it was necessary to increase loops along the feathers to ensure that when rigging, they could contort into necessary poses. Such a necessary pose could be sitting with wings tucked at the side or when jumping, the wings may flap as a way to boost themself upwards.
+
+To handle the wings I followed this simple tutorial: https://www.youtube.com/watch?v=ZTDSZ5s8tQo. Whereas the rest of the body I still relied on https://www.youtube.com/watch?v=Qunol1EYdd8 as I still haven't learnt the full process. However, I have learnt the differences between the "Single-chain solver" (SC) IK handle and the "Rotate-plane solver" (RP) IK handle. The difference being RP is good for knees and elbows. It allows for two separate joints within the same chain to move towards or apart from each other while the joint(s) inbetween move accordingly to that and the pole vector. In the instance of a knee, the pole vector would be in front of the knee as it directs where said knee should bend. Compared to a SC IK handle which can rotate but the any joints inbetween would move alongside the affect joint. This IK handle is handy for things like feet or hands as they need to remain adjoined to the leg or wrist. If you move the arm or leg, the hand or foot moves along with it.
+
+This week I also worked on the Mush the raccoon NPC. Initially, it was rather tricky because I hadn't had a sketch to best show their face from directly the front. With help from Jacinta and her sketches, I was able to model the character to a point that we're content with. In class, we plan to polish it to ensure the tired personality comes across well in their basic expression. I also forgot to model the tail sticking straight out and as a result have learnt the repercussions. Because of this, the tail allows for minimum movement before contorting in undesired ways. This maybe something I need to revisit in this model. Otherwise, it is satisfactory because I can't imagine a time that fits the NPC's personality in which their tail would be more expressive or moving beyond its current limit.
+
+I also learnt that Mush has a kid. The model for the currently unnamed child is mostly proportionately scaled down from Mush. The main difference being the ears are larger, as are the eyes and puffy cheeks to go along these enlarged features. Jacinta and I decided to make these changes to make it clear that this character is a child and therefore more expressive.
+
+![Cawson WIP 1](https://user-images.githubusercontent.com/128340411/229355455-874e208b-5b61-4597-a9b6-1b3ba93b6dcf.PNG)
+
+![Mush WIP 2](https://user-images.githubusercontent.com/128340411/229355468-791964a8-5f78-4fc4-82b5-2fdde536d07a.PNG)
 
 _**What I’m doing next…**_
 
@@ -42,11 +54,13 @@ Type here...
 
 _**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ 2/4/2023
+_**Date Submitted:**_ 02/04/2023
 
 _**What I’ve been working on…**_
 
-This week I began working on concept art for the environment. I have one completed one that is of the queen bee's dwelling. And I also finalized the game's colour pallet with Emily to help with keeping things consistent in the long run. I’ve also begun working on some logos and fonts for the game though nothing has been finalised yet.![](https://cdn.discordapp.com/attachments/1084796914182131785/1091676384998477864/D5CFA78C-C12E-4D20-AACA-A5C5E9D24E3E.jpg)
+This week I began working on concept art for the environment. I have one completed one that is of the queen bee's dwelling. And I also finalized the game's colour pallet with Emily to help with keeping things consistent in the long run. I’ve also begun working on some logos and fonts for the game though nothing has been finalised yet.
+
+![](https://cdn.discordapp.com/attachments/1084796914182131785/1091676384998477864/D5CFA78C-C12E-4D20-AACA-A5C5E9D24E3E.jpg)
 
 _**What I’m doing next…**_
 
