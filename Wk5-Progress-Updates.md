@@ -40,13 +40,13 @@ Type here...
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 2/4/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I began working on concept art for the environment. I have one completed one that is of the queen bee's dwelling. And I also finalized the game's colour pallet with Emily to help with keeping things consistent in the long run. I’ve also begun working on some logos and fonts for the game though nothing has been finalised yet.![](https://cdn.discordapp.com/attachments/1084796914182131785/1091676384998477864/D5CFA78C-C12E-4D20-AACA-A5C5E9D24E3E.jpg)
 
 _**What I’m doing next…**_
 
