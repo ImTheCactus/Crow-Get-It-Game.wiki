@@ -12,6 +12,8 @@ The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you 
 
 To achieve this mood, a creamy palette with warm undertones will work effectively.
 
+![Colour Moodboard](https://user-images.githubusercontent.com/128340411/229331949-983e981c-9ef2-48a8-a3bc-fd851f231a60.png)
+
 ## Tri limitation ##
 
 * Player Model = 2000 Tris
@@ -20,6 +22,8 @@ To achieve this mood, a creamy palette with warm undertones will work effectivel
 * Environment Map = ??? Tris
 
 To best explain the decisions...
+
+![Environment MoodBoard](https://user-images.githubusercontent.com/128340411/229330633-5e5f0422-a390-4b0c-96d8-2e67e9aec0b4.png)
 
 ## Shape language ##
 
@@ -30,9 +34,5 @@ Similarly to Animal Crossing, a rounded shape language will be used. However, wi
 Type here...
 
 ## Logos ##
-
-Type here...
-
-## Mood-board ##
 
 Type here...
