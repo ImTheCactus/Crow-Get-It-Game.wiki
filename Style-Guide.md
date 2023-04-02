@@ -23,6 +23,14 @@ To achieve this mood, a creamy palette with warm undertones will work effectivel
 
 To best explain the decisions...
 
+The below mood boards are to indicate the visual style for the respective categories and how they may look with their tri limitations.
+
+**NPC Mood Board:**
+
+![NPC MoodBoard](https://user-images.githubusercontent.com/128340411/229332645-86016de0-61b4-4b2c-8118-8a53b65ace43.png)
+
+**Environment Mood Board:**
+
 ![Environment MoodBoard](https://user-images.githubusercontent.com/128340411/229330633-5e5f0422-a390-4b0c-96d8-2e67e9aec0b4.png)
 
 ## Shape language ##
