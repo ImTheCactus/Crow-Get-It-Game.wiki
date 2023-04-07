@@ -26,11 +26,11 @@ I also learnt that Mush has a kid. The model for the currently unnamed child is 
 
 _**What I’m doing next…**_
 
-Type here…
+My assigned tasks for this upcoming week are to begin animations for the already designed characters. This includes the Cawson the crow, Mush the raccoon and Choc "Chip" the bear. In terms of what animations I need to complete for each character, the NPCs require one idle animation each. Perhaps in future (if there is enough time) there maybe specific cutscene animations like Mush crawling over a log. However, for the player there are four acts I need to animate; idling, walking, jumping and a peck attack. This coming week I only need to do super simplistic animations so that Zac can test how to implement animations into a Unity scene.
 
 _**Anything blocking me…**_
 
-Type here…
+There is nothing blocking me at this time.
 
 ***
 
