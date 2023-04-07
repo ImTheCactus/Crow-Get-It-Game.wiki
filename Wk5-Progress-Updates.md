@@ -2,7 +2,7 @@ For this exercise, fill out the following information. It’s formatted as a scr
 
 > This page is incomplete. The following information needs to be fulfilled.
 
-## Sprint: Type here… ##
+## Sprint: Getting characters to move continued... ##
 
 _**Name:**_ Emily Bullock
 
