@@ -4,13 +4,47 @@ For this exercise, fill out the following information. It’s formatted as a scr
 
 ## Sprint: Getting characters to move (Continued...) ##
 
-_**Name:**_ Type here…
+_**Name:**_ Emily Bullock
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 09/04/2023
 
 _**What I’ve been working on…**_
 
-Type here…
+This week I worked on the prototype animations for the prepared characters. This needed to be done so that Zac would be able to test implementation of animations into the Unity scene. However, I found that I had a lot more time because they were such simple animations that I begun some of the polished animations.
+
+The first one I worked on was Mush's idle animation:
+
+![Mush-Progress](https://user-images.githubusercontent.com/128340411/230762817-d9003be6-5cce-4d86-870f-502de7f0a2e3.gif)
+
+With this one I got carried away and nearly polished it from the get go. I also received feedback from Jacinta on how I could improve the model as well as answering some questions about the rig's quirks. Afterwards I realised and remembered not to polish them at this stage.
+
+Next was Choc Chip's idle animation:
+
+![Choc-Chip-Progress](https://user-images.githubusercontent.com/128340411/230762098-a17c401a-5ea1-4af8-9fa5-8f5a2164c974.gif)
+
+This one was more fun to do because I actually had to act out the motion to understand it. For instance, I sat on the floor and noticed which foot pointed when my torso leant to the left or right. As well as the elbows gently suggesting the direction I was leaning/facing. It was a very fun and useful exercise to play with to improve my animation. I did also update the colours and I felt the original colours weren't sufficient. They were too bright and light. I wanted to make it a softer, warmer, duller brown that appears comforting. I decided to enact this change because the character designs contribute to the mood of the game and the mood of our game is to be soft, warm, comforting.
+
+Lastly was Cawson's 4 animations (Idle, Walk, Jump, Peck):
+
+Idle:
+
+![Cawson-Idle-Progress](https://user-images.githubusercontent.com/128340411/230762318-497ac99d-803f-4f2d-bd62-a67746ce1e3c.gif)
+
+Walk:
+
+![Cawson-Walk](https://user-images.githubusercontent.com/128340411/230762320-eac9479d-46a0-41f8-a492-c05ef7123766.gif)
+
+Jump:
+
+![Cawson-Jump-Progress](https://user-images.githubusercontent.com/128340411/230762322-fd37f63d-92f2-4c6a-9f42-b2278374692d.gif)
+
+Peck:
+
+![Cawson-Peck-Progress](https://user-images.githubusercontent.com/128340411/230762676-aa81c352-01e5-4b35-b0a2-16a8bc8de57d.gif)
+
+I didn't polish Cawson's animations because I ran out of time but also I'd like some input as to how they should behave (personality wise) and if there are niche constraints I must consider since these animations will be used when controls are triggered. For instance, I can't model Cawson off the ground in the jump animation because that is tackled in the coding portion. Instead, I kept the body in the same y-height and raised the wings and legs to suggest leaving the ground.
+
+Also for each of these prototype animations I limited the amount of animation to do with the wings since they're a bit finicky and I'd rather spend the time doing them when it comes to polishing.
 
 _**What I’m doing next…**_
 
