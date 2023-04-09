@@ -44,7 +44,7 @@ Peck:
 
 I didn't polish Cawson's animations because I ran out of time but also I'd like some input as to how they should behave (personality wise) and if there are niche constraints I must consider since these animations will be used when controls are triggered. For instance, I can't model Cawson off the ground in the jump animation because that is tackled in the coding portion. Instead, I kept the body in the same y-height and raised the wings and legs to suggest leaving the ground.
 
-Also for each of these prototype animations I limited the amount of animation to do with the wings since they're a bit finicky and I'd rather spend the time doing them when it comes to polishing.
+Also for each of these prototype animations I limited the amount of animation to do with the wings since they're a bit finicky and I'd rather spend the time doing them when it comes to polishing. It may also be worth adjusting the colours of Cawson to match Mush and Chip.
 
 _**What I’m doing next…**_
 
