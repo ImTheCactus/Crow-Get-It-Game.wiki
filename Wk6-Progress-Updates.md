@@ -48,11 +48,13 @@ Also for each of these prototype animations I limited the amount of animation to
 
 _**What I’m doing next…**_
 
-Type here…
+This week my goal is to complete the polished animations for Cawson. Beyond that task, personally I'd like to get the final NPC and Boss done but I understand I need to direct my focus towards beginning the environment modelling for the vertical slice. Fortunately, I've recently learnt about the terrain tool plug-in Unity offers so if I can make custom trees and other environmental props - I can switch out the realistic models with these stylised ones and use the plug-in. This will make the production of the design far faster and easy to manipulate - not to mention potentially add a wind effect to props which would suit the game.
 
 _**Anything blocking me…**_
 
-Type here…
+A couple thing somewhat blocking me is knowing the full constraints of Cawson's animations. By this I mean, is there anything I can't or shouldn't do since this is the player's model and therefore needs to be receptible to commands and controls. It would also be good to have more input since these animations will be under more scrutiny than the other characters as Cawson will constantly be in view of the player.
+
+Aside from Cawson's animations, I would like to also get perspective concepts of the environment. For instance, one in a wheat field, a forest etc. Particularly, if the area is special and is related to a quest! I need these sketches from Shiona or Jacinta. In the mean-time I can at least start modelling tree, bush, stone and grass variants to use as props.
 
 ***
 
