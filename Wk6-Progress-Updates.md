@@ -77,21 +77,24 @@ Type here...
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 11/4/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+I started off by coming up with 3 different dwelling ideas for Mush with 2 reflecting the original log design concept by Jacinta and the other was inspired by a hollowed tree dwelling I found when researching wild raccoon homes. Number 2 became the chosen dwelling for Mush so I then progressed with making it more legible and neater along with giving it a rough turnaround for Emily and a POV illustration showing roughly what it would look like when Cawson encounters Mush for the first time at the dwelling. And I also drew up a rough concept of my NPC Willow the Fox along with a rough concept of her dwelling.
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1093029941211320380/AC5461C2-3F61-4CD5-8343-29EA2DEB94AD.jpg)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1094908253953085450/F7055D63-8356-4E9D-BDA2-46C42A67E263.jpg)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1093373361217871902/293B3A47-C76C-4F26-B7BC-C756EE86DD5F.png)
 
 _**What I’m doing next…**_
 
-Type here...
+Due to the fact that Emily will be working on the environment soon, I have made it my priority to get the concept work done for Cawson's POV shots. this includes the boss fight area, corn field, and at least 3 different shots of the forest, and the river. If I have time I will continue working on the other dwelling and such but this is my main priority this week since Emily will need them to progress on the environment.
 
 _**Anything blocking me…**_
 
-Type here...
+nothing is blocking me at this moment
 
 ***
 
