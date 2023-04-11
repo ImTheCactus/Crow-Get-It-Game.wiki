@@ -64,11 +64,11 @@ This week I began working on concept art for the environment. I have one complet
 
 _**What I’m doing next…**_
 
-Type here...
+I’m going to be continuing to work on the concept stuff for the environment and NPC dwellings. though I'm going to begin focusing mainly on the stuff for the first quest such as Mush's dwelling and environment concepts from Cawson's POV, as well as the logos and fonts.
 
 _**Anything blocking me…**_
 
-Type here...
+There is nothing blocking me at the moment
 
 ***
 
