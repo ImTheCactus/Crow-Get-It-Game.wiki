@@ -56,9 +56,13 @@ _**Date Submitted:**_ 1/04/2023
 
 _**What I’ve been working on…**_
 
-This week I began working on the basic concepts for Cawsons design, the main character for the game, I started off with some basic sketches of the character. Which I then shared these sketches with Emily, Jacinta, and Zac for approval. Afterwards, I developed a rough 3d digital model on Zbrush using my sketch as a reference to help flush out the character a bit better in a 3D space. This model was then turned into a turnaround via screenshots (front, back, right, left, top and bottom). These were then handed off to Emily so they could help as a general reference to help when she’s modelling the final model for Cawson.
+This week I began working on the basic concepts for Cawsons design, the main character for the game, I started off with some basic sketches of the character. I then shared these sketches with Emily, Jacinta, and Zac for approval. Afterwards, I developed a rough 3d digital model on Zbrush using my sketch as a reference to help flush out the character a bit better in a 3D space. This model was then turned into a turnaround via screenshots (front, back, right, left, top and bottom). These were then handed off to Emily so they could help as a general reference to help when she’s modelling the final model for Cawson.
 I also established a group-accessible Pinterest board that anyone in the group can add to that acts as our mood board for the game.
 I also created a basic bird’s eye view concept map for the environment of the game map. This was to help with figuring out the basic layout of the map and allow for changes and improvements to be discussed during our next meeting.
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1095166555609899088/conceptcawson.png)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1095166555333070969/turn1.png)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1095166555026890843/turn_2.png)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1095166556012544060/image.png)
 
 _**What I’m doing next…**_
 
