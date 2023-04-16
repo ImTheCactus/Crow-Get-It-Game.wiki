@@ -98,18 +98,20 @@ nothing is blocking me at this moment
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Zac Taylor
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 16/4/23
 
 _**What I’ve been working on…**_
 
-Type here...
+this week i tried to create a way for characters to interact with an npc and have that relay to an object to create progressive diologue. I also tried to set up basic animations and toon shading. however i wansnt successful in mush other than making the player able to interact with an object and that object recieve send a line of code to the logs. i did also use this script to delete the object needed to collect to progress diologue with this npc as a start to the diologue basics.
+
 
 _**What I’m doing next…**_
 
-Type here...
+im going to try get the code for interactions going but if i cant im going to work on setting up the new model of cawson into the environment, with the other npc models so we have a full dev scene we can use
+
 
 _**Anything blocking me…**_
 
-Type here...
+for importing assets into the scene im going to need the updated models from emily
