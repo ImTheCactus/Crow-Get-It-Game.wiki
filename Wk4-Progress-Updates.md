@@ -78,16 +78,16 @@ Nothing is blocking me at this stage😊
 
 _**Name:**_ Zac Taylor
 
-_**Date Submitted:**_ 2/4/23
+_**Date Submitted:**_ 26/3/23
 
 _**What I’ve been working on…**_
 
-This week I fixed the movement script so the character can jump, the amount of times a character can jump before hitting the ground can also be either changed manually in the editor or by adding an item in the future that can increase this value. I have also created a new interaction script this week that can pair with other objects allowing our player to press the "E" key to do specific actions like talk to people or pick up items etc. for now the scene has a cube which just tells the log that its working. last i made it so our player camera wont clip through items from a specific layer down. because this feature is layer based, we can make it move from walls, but be unobstructed by foliage 
+This week I created a movement script and a camera movement script. however the jump doesnt seem to be working 
 
 _**What I’m doing next…**_
 
+next week im going to try fix the jump and change the camera slighlty so that the angles suit a little better
 
 
 _**Anything blocking me…**_
 
-I think the next step will be to add in the characters with diologue into a dev scene so we can make the interactions work, we can also add in the items that they need to progress diologue which will require an inventory system. so to get all of this done i will need the 3d files and diologue from Emily and Jacinta respectively.
