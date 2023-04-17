@@ -42,6 +42,7 @@ _**What I’ve been working on…**_
 
 This week I have been working on developing the NPCs more. I've concepted and finalised the designs of the NPCs and further developed the personalities of each. The second quest including the other two NPC’s Choc Chip and Queenie involves the retrieval of some honey!
 
+
 _**What I’m doing next…**_
 
 Next I will continue working on the NPCs and the quest icons. I Will fully develop the quests for each NPC and make the asset list for Zach
