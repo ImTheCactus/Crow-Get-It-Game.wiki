@@ -87,3 +87,15 @@ _**What I’m doing next…**_
 _**Anything blocking me…**_
 
 I think the next step will be to add in the characters with diologue into a dev scene so we can make the interactions work, we can also add in the items that they need to progress diologue which will require an inventory system. so to get all of this done i will need the 3d files and diologue from Emily and Jacinta respectively.
+
+What I’ve been working on…
+This week I have been working on developing the NPCs more. I've concepted and finalised the designs of the npcs and further developed the personalities of each. The second quest including the other two NPC’s Choc Chip and Queenie involves the retrieval of some honey!
+
+
+
+
+What I’m doing next…
+Next I will continue working on the NPCs and the quest icons. I Will fully develop the quests for each NPC and make the asset list for Zach
+
+Anything blocking me…
+Nothing is blocking me at the moment
