@@ -41,7 +41,9 @@ _**Date Submitted:**_ 17/4/23…
 _**What I’ve been working on…**_
 
 This week I have been working on developing the NPCs more. I've concepted and finalised the designs of the NPCs and further developed the personalities of each. The second quest including the other two NPC’s Choc Chip and Queenie involves the retrieval of some honey!
-
+https://cdn.discordapp.com/attachments/1084791405119016991/1097354267817426944/final_npc.png
+https://cdn.discordapp.com/attachments/1084791405119016991/1097354268090048594/npc_development.png
+https://cdn.discordapp.com/attachments/1084791405119016991/1097354268408811600/quest_icon_brainstorming.png
 
 _**What I’m doing next…**_
 
