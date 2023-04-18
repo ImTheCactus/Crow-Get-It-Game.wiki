@@ -25,7 +25,7 @@
 [[ Wk6 Progress Updates | Wk6 Progress Updates ]]
 
 
-[[ Wk7 Progress Updates | Wk7 Progress Updates ]]
+[[ Wk7 (Break Wk) Progress Updates | Wk7 Progress Updates ]]
 
 
 [[ Wk8 Progress Updates | Wk8 Progress Updates ]]
@@ -34,7 +34,7 @@
 [[ Wk9 Progress Updates | Wk9 Progress Updates ]]
 
 
-[[ Wk10 Progress Updates | Wk10 Progress Updates ]]
+[[ Wk10 (Break Wk) Progress Updates | Wk10 Progress Updates ]]
 
 
 [[ Issue Tracking & Bug Report | Issue Tracking & Bug Report ]]
