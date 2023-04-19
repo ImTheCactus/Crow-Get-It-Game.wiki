@@ -30,6 +30,12 @@ Peck:
 
 I also started work on modelling environmental props such as trees. Each of my chosen models for the trees are exported as FBX and then I began to try to use them as a custom tree prefab in Unity so that I could paint them onto the terrain. I've managed to get them to a point where the trees appear with the base of the trunk flush to the ground where-as previously the tree would appear half-way through the ground. This was the result of anchor in Maya set to the default central position of the model before exporting said model. However, it does make me wonder if it's worth making excess geometry for below the surface so that if trees are placed on a hill, the underside of the trunk isn't visible.
 
+These are all the various experimental trees that I made to play with shapes. I focussed on two species - pine and oak.
+
+![All Trees](https://user-images.githubusercontent.com/128340411/233035975-eae91b11-565e-4822-82b9-dc52c497c9a1.jpg)
+
+These are the trees I chose to refine for brushes:
+
 ![Selected Trees](https://user-images.githubusercontent.com/128340411/233034280-754c31a2-6799-4373-bfce-88efb7a4e3d1.jpg)
 
 _**What I’m doing next…**_
