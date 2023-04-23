@@ -58,23 +58,26 @@ Aside from Cawson's animations, I would like to also get perspective concepts of
 
 ***
 
-_**Name:**_ Type here…
+_**Name:**_ Jacinta
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 23/4/2023
 
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I worked on developing the quest icons and the NPC profiles. Im still experimenting with the quest icons and understanding how they will pop up for the player. This includes whether or not there will be drop down options for the quests or if it will be in another menu. This week I also completed the asset list.
+
+https://cdn.discordapp.com/attachments/1084791405119016991/1099703170235641896/Untitled_Artwork_2.png
+https://cdn.discordapp.com/attachments/1084791405119016991/1099703170650886286/Screenshot_2023-04-16_at_12.22.57_pm.png
+https://cdn.discordapp.com/attachments/1084791405119016991/1099703170910920786/Screenshot_2023-04-16_at_12.27.07_pm.png
 
 _**What I’m doing next…**_
 
-Type here...
+Next I am going to be working on some interaction sketches between the player and the NPCs as well as the turnaround for queenie the bee
 
 _**Anything blocking me…**_
 
-Type here...
-
+nothing is blocking me at the moment
 ***
 
 _**Name:**_ Shiona Limerick
