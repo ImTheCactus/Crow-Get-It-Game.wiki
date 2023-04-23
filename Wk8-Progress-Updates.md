@@ -32,7 +32,6 @@ Final selection of all small props:
 
 ![Small Prop Tree Selection](https://user-images.githubusercontent.com/128340411/233843745-a605d2b2-c082-460f-9a03-ac3d048c71b0.jpg)
 
-
 _**What I’m doing next…**_
 
 Type here…
@@ -43,14 +42,19 @@ Type here…
 
 ***
 
-_**Name:**_ Type here…
+_**Name:**_ Jacinta
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 23/4/2023
 
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I worked on a map of the environment, a logo for the game and the title page, buttons for the menus and some fun little animations for special effects. I haven't finished the title screen because I want to talk to Emily about using the environment assets to put together a little backdrop.
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099682510578913392/IMG_0568.png)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1097361453368999966/Untitled_Artwork.gif)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099687674652139661/Untitled_Artwork.gif)
+![](https://resilienteducator.com/classroom-resources/stickers-motivation-positive-behavior/#:~:text=Stickers%20are%20a%20great%20way,they%20are%20badges%20of%20honor.)
+![](https://cdn.discordapp.com/attachments/1084796914182131785/1099212946103603290/Untitled_Artwork_12.jpg)
 
 _**What I’m doing next…**_
 
