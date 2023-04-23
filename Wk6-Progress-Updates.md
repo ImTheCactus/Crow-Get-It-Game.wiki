@@ -67,10 +67,9 @@ _**What I’ve been working on…**_
 
 This week I worked on developing the quest icons and the NPC profiles. Im still experimenting with the quest icons and understanding how they will pop up for the player. This includes whether or not there will be drop down options for the quests or if it will be in another menu. This week I also completed the asset list.
 
-https://cdn.discordapp.com/attachments/1084791405119016991/1099703170235641896/Untitled_Artwork_2.png
-https://cdn.discordapp.com/attachments/1084791405119016991/1099703170650886286/Screenshot_2023-04-16_at_12.22.57_pm.png
-https://cdn.discordapp.com/attachments/1084791405119016991/1099703170910920786/Screenshot_2023-04-16_at_12.27.07_pm.png
-
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099703170235641896/Untitled_Artwork_2.png)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099703170650886286/Screenshot_2023-04-16_at_12.22.57_pm.png)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099703170910920786/Screenshot_2023-04-16_at_12.27.07_pm.png)
 _**What I’m doing next…**_
 
 Next I am going to be working on some interaction sketches between the player and the NPCs as well as the turnaround for queenie the bee
