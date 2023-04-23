@@ -59,6 +59,7 @@ Unfortunately I didn't get much done this week so I'm disappointed with the lack
 ![](https://cdn.discordapp.com/attachments/1084797081849430026/1099213577644167318/Screenshot_2023-04-22_at_2.01.49_pm.png)
 ![](https://cdn.discordapp.com/attachments/1084797081849430026/1099706962385588314/Screenshot_2023-04-23_at_10.40.52_pm.png)
 ![](https://cdn.discordapp.com/attachments/1084797081849430026/1099706962570121287/Screenshot_2023-04-23_at_10.40.57_pm.png )
+
 _**What I’m doing next…**_
 
 Next week I am going to work on a map for the game that will include the forest, farm and city. I want to work on a title screen as well as buttons for the menus. There will also be some animation effects that I would like to do and if i have time i want to digitise the interaction sketches I did the past week. 
