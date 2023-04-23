@@ -2,10 +2,37 @@ This page provides an insight into the characters and who they are as individual
 
 > This page is incomplete. The following information needs to be fulfilled.
 
-Things to consider and write about:
-Each character needs descriptions about the following and how they tie into the story and environment of the game.
-1. Biography
-1. Personality
-1. Dialogue
-1. Self-expression
-1. Concept art illustrations
+**Name:** Choc “Chip”.
+
+**Species:** Grizzly bear.
+
+**Personality:** Chip is a very shy bear that struggles with talking. They tend to forget words or stutter. Because of this struggle they try not to talk much and feel very shy and self-conscious. As a result they tend to show how they feel rather than express through words. Typically, they’re quite chipper and like their alone time. When they socialise too much they tend to turn to food and a quiet space.
+
+**Quests Available:** 2nd Quest: “Funny honey” in this quest the player needs to… _TYPE HERE…_
+
+**Schedule:** Night-owl.
+
+***
+
+**Name:** Mush.
+
+**Species:** Raccoon.
+
+**Personality:** Mush is a sleepy raccoon who lazily stumbles through life. Most of the time Mush sleeps in their little log den and slowly meanders to food and water in the evenings. Along the way, Mush tends to trip over their own feet and fall over – usually rolling over with a plump thump.
+Quests Available: 1st Quest: “Drop crop” in this quest the player needs to get fruit from the nearby tree. In order to complete this quest, the player must parkour up a tree to reach a fruit and then peck the stem so that the fruit drops to the floor. From there the player can gift the fruit to Mush and finish the quest. This quest introduces the player to the core mechanics of the game in a small and simple dose.
+
+**Schedule:** Night-owl.
+
+***
+
+**Name:** Queen Bee “Queenie”.
+
+**Species:** Bumble Bee.
+
+**Personality:** Queenie is a hyperactive bee constantly muttering tasks to themselves which they need to delegate. They are easily distracted and interrupt their own thoughts with thoughts of tasks. Their flying and speech appear generally scattered or twitchy because they’re over worked and highly depended upon for their colony.
+
+**Quests Available:** _… TYPE HERE…_
+
+**Schedule:** Early-bird.
+
+**Trades Unlocked:** _… TYPE HERE…_
