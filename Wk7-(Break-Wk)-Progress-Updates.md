@@ -48,22 +48,24 @@ Right now I'm experiencing the effects of COVID-19 so my productivity will be de
 
 ***
 
-_**Name:**_ Type here…
+_**Name:**_ Jacinta
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 23/4/23
 
 
 _**What I’ve been working on…**_
 
-Type here...
-
+Unfortunately I didn't get much done this week so I'm disappointed with the lack of progress from my end. I sketched out the interaction scenes and turnarounds. I did a small sketch idea of choc chips burrow and also sketched out some quest items but none of high quality. I also did some more stuff with the quest icons.
+![](https://cdn.discordapp.com/attachments/1084797081849430026/1099213577644167318/Screenshot_2023-04-22_at_2.01.49_pm.png)
+![](https://cdn.discordapp.com/attachments/1084797081849430026/1099706962385588314/Screenshot_2023-04-23_at_10.40.52_pm.png)
+https://cdn.discordapp.com/attachments/1084797081849430026/1099706962570121287/Screenshot_2023-04-23_at_10.40.57_pm.png
 _**What I’m doing next…**_
 
-Type here...
+Next week I am going to work on a map for the game that will include the forest, farm and city. I want to work on a title screen as well as buttons for the menus. There will also be some animation effects that I would like to do and if i have time i want to digitise the interaction sketches I did the past week. 
 
 _**Anything blocking me…**_
 
-Type here...
+The only thing blocking me at this moment is myself. I've been busy with other units and need to prioritise my time better :(
 
 ***
 
