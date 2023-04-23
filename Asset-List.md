@@ -4,24 +4,66 @@ This page provides an a full list of every asset used to create and embellish Cr
 
 ### 3D Character models ###
 
-* Type here...
+* Cawson the Crow (Player)
+* Choc "Chip" the Bear (NPC)
+* Mush the Raccoon (NPC)
+* Queen Bee (NPC)
+* Scarecrow (Boss) - HP Stage 1
+* Scarecrow (Boss) - HP Stage 2
+* Scarecrow (Boss) - HP Stage 3
 
 ### 3D Environmental models ###
 
-* Type here...
+* Wheat
+* Rocks
+* Logs
+* Pine Trees
+* Oak Trees
+* Birch Trees
+* Pond
+* Ducks
+* Dam
+* Beehive
+* Sticks (Quest Item)
+* Fruit (Quest Item)
+* Worms (Quest Item)
+* Flowers (Quest Item)
 
 ### Animations (including cycles) ###
 
-* Type here...
+* Cawson the Crow (Player) - Idle
+* Cawson the Crow (Player) - Walk
+* Cawson the Crow (Player) - Jump
+* Cawson the Crow (Player) - Peck
+* Choc "Chip" the Bear (NPC) - Idle
+* Mush the Raccoon (NPC) - Idle
+* Scarecrow (Boss) - HP Stage 1 - Idle
+* Scarecrow (Boss) - HP Stage 1 - Move
+* Scarecrow (Boss) - HP Stage 1 - Attack
+* Scarecrow (Boss) - HP Stage 2 - Idle
+* Scarecrow (Boss) - HP Stage 2 - Move
+* Scarecrow (Boss) - HP Stage 2 - Attack
+* Scarecrow (Boss) - HP Stage 3 - Idle
+* Scarecrow (Boss) - HP Stage 3 - Move
+* Scarecrow (Boss) - HP Stage 3 - Attack
+
 
 ### C# Coding Scripts ###
 
-* Type here...
+* Move (Player Ctrls)
+* Jump (Player Ctrls)
+* Interact (Player Ctrls)
+* Inventory (Player Ctrls)
 
 ### UI Art (including dialogue) ###
 
-* Type here...
+* Quest Dialogue
+* Text Box
+* NPC Icons
+* Quest Icons
 
 ### Particle effects ###
 
-* Type here...
+* Bee Swarm
+* Leaves falling
+* Leaves wind
