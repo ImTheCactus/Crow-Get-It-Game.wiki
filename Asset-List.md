@@ -24,10 +24,9 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Ducks
 * Dam
 * Beehive
-* Sticks (Quest Item)
-* Fruit (Quest Item)
-* Worms (Quest Item)
-* Flowers (Quest Item)
+* Peach (Quest Item: Mush)
+* Flowers (Quest Item: Queenie)
+* Honey (Quest Item: Choc Chip)
 
 ### Animations (including cycles) ###
 
