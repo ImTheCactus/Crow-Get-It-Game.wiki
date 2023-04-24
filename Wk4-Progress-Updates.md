@@ -82,12 +82,13 @@ _**Date Submitted:**_ 26/3/23
 
 _**What I’ve been working on…**_
 
-This week I created a movement script and a camera movement script. however the jump doesnt seem to be working 
+This week I created a movement script and a camera movement script. This lets the player use the wasd keys to move, but also use the mouse to drag around a thrid person camera. however the jump doesnt seem to be working which is the next starting point to go from
 
 _**What I’m doing next…**_
 
-next week im going to try fix the jump and change the camera slighlty so that the angles suit a little better
+next week im going to try fix the jump, and change the camera slighlty so that the angles suit a little better and its not looking too far down
 
 
 _**Anything blocking me…**_
+nothing for the moment
 
