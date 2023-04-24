@@ -66,21 +66,24 @@ Type here...
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 24/04/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+I re-organised the Pinterest board and finished the last 2 concepts for Chip and Cawson's dwellings. and began modelling Cawsons dwelling in Maya.
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1100030325565947914/IMG_7277.jpg)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1100030325943447613/IMG_7276.jpg)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1100031359239589918/image.png)
 
 _**What I’m doing next…**_
 
-Type here...
+this week I'm going to continue working on the dwelling models as well as the assets needed for the quests e.g. peach, cork, honey, and flower. I will also be working on finalising the Art Styal wiki page to get it ready for submission soon.
 
 _**Anything blocking me…**_
 
-Type here...
+I just need the sketches for the quest items from Jacinta.
 
 ***
 
