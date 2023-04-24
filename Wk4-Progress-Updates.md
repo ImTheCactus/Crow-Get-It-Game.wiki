@@ -44,11 +44,11 @@ This week I was working on the development of the NPCs and the very first fetch 
 
 _**What I’m doing next…**_
 
-Type here...
+Next I am going to continue working on the NPC's and finalising their design.
 
 _**Anything blocking me…**_
 
-***
+Nothing is blocking me at the moment.
 
 _**Name:**_ Shiona Limerick
 
