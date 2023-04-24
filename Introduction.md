@@ -23,7 +23,7 @@ Type here...
 
 ## A comparison ‘tagline’ is good - “it’s like Robot Unicorn Attack meets Flappy Bird” ##
 
-Type here...
+"A play style of Stardew Valley and the look of Animal Crossing and Untitled Goose Game"
 
 ***
 
