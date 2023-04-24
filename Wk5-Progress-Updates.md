@@ -84,7 +84,7 @@ This week I fixed the movement script so the character can jump, the amount of t
 
 _**What I’m doing next…**_
 
-
+next week my plans are to get the interact sripts to talk to each other so we can aply it to the diologue. If I have time I would also like to try set up some cell shading from the shadergraphs
 
 _**Anything blocking me…**_
 
