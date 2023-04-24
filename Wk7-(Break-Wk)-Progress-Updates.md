@@ -70,21 +70,27 @@ The only thing blocking me at this moment is myself. I've been busy with other u
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 24/04/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I focused exclusively on the concept work for the environment since Emily was moving on to sculpt the environment models and needed them. so they became my main priority. the first did a small turnaround sketch of the first quest NPC Mushs' dwelling as well as a quick Pov illustration. I then did 4 Pov environment shots: the river, boss area, entrance to the corn maze and a basic forest concept. two of these I coloured roughly to test out our colour pallet to see how they all work together. I also drew a small concept idea for Clawson's dwelling. Finally, I did some work trying to narrow down the font style of the game creating a mood board and making some logo ideas.
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1100023277151334451/Mush.jpg)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1100023276845146122/Concept_illustrations.jpg)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1095640045064560661/image.png)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1100025923635519529/image.png)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1095650081501347910/Logo1.png)
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1095650082206007346/Logo1nobackground.png)
 
 _**What I’m doing next…**_
 
-Type here...
+This week I'm going to reorganise the interest board into sections so we can more easily add things into the corresponding sections for environment, characters, shaders, and material ideas. I will also be finalizing the 2 remaining dwelling designs for Chip and Cawson. I also aim to start modelling the dwellings for the map in Maya.
 
 _**Anything blocking me…**_
 
-Type here...
+nothing is blocking me currently.
 
 ***
 
