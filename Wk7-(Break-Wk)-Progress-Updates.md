@@ -94,13 +94,13 @@ nothing is blocking me currently.
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Zachary Taylor
 
 _**Date Submitted:**_ Type here...
 
 _**What I’ve been working on…**_
 
-Type here...
+This week ive continued on the task of...
 
 _**What I’m doing next…**_
 
