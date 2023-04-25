@@ -87,18 +87,18 @@ I just need the sketches for the quest items from Jacinta.
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Zachary Taylor
 
 _**Date Submitted:**_ Type here...
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I added in the cawson model and animations for the prefab so that we have a set character to drag into the scenes
 
 _**What I’m doing next…**_
 
-Type here...
+I will be creating a menu and creating the second step in the interaction code so that diologue progresses on item pickup
 
 _**Anything blocking me…**_
 
-Type here...
+I want to upload the correct items so i can attach the right scripts to them so i will need those from everyone but i can use a basic ball object over it until i get it.
