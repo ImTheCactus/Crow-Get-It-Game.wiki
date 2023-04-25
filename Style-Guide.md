@@ -45,15 +45,15 @@ Similarly to Animal Crossing, a rounded shape language will be used, however, wi
 
 The font we decided to use for our game was designed by Jacinta. we have 2 main fonts one for regular text and one for Quests and titles.
 
-Regular font
+Regular font:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100275168674324520/image.png)
 
-Quest and title font
+Quest and title font:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100275414200492032/image.png)
 
-Font Mood board
+Font Mood board:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100025923635519529/image.png)
 
@@ -61,25 +61,25 @@ Font Mood board
 
 we have two logos one for the game and one for the company.
 
-Game Logo
+Game Logo:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100277914253148212/image.png)
 
 The final logo was completed and designed by Jacinta
 
-The logo prototypes and development
+The logo prototypes and development:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100317513583186030/image.png)
 
 Done by both Shiona and Jacinta
 
-Company Logo
+Company Logo:
 
 ![](https://cdn.discordapp.com/attachments/1084791405119016991/1100306185049083964/image.png)
 
 The final logo was compleated and designed by Shiona
 
-logo prototypes and development
+logo prototypes and development:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100315829360406600/image.png)
 
