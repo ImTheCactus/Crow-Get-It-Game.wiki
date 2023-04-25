@@ -19,6 +19,7 @@ To achieve this mood, a creamy palette with warm undertones will work effectivel
 * Player Model = 2000 Tris
 * NPC Models = 1000 Tris
 * Environment Props = 500 Tris
+* Quest Props = 200 Tris
 * Environment Map = ??? Tris
 
 To best explain the decisions...
