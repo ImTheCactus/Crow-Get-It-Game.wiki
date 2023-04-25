@@ -34,7 +34,7 @@ The mood boards below indicate the visual style for the respective categories an
 
 ![Environment MoodBoard](https://user-images.githubusercontent.com/128340411/229330633-5e5f0422-a390-4b0c-96d8-2e67e9aec0b4.png)
 
-Official Pinterest Collab Board =
+Official Pinterest Collab Board:
 https://pin.it/6GAPaFS
 
 ## Shape language ##
