@@ -4,7 +4,7 @@ This page provides an insight into the design considerations across the game and
 
 ## Mood ##
 
-The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you can play when you want to time out. This game is inspired my games that share similar styles to _Animal Crossing: New Horizon_ or any of its predecessors. This particular _Animal Crossing_ influences in aesthetic style whereas the whole franchise influences the play style.
+The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you can play when you want to time out. This game is inspired by games that share similar styles to _Animal Crossing: New Horizon_ or any of its predecessors. This particular _Animal Crossing_ influences aesthetic style whereas the whole franchise influences the play style.
 
 ![ACNH Night](https://user-images.githubusercontent.com/128340411/229285349-d3802324-6106-4ec7-b31f-bfcc9d737dcd.jpg)
 
@@ -16,15 +16,15 @@ To achieve this mood, a creamy palette with warm undertones will work effectivel
 
 ## Tri limitation ##
 
+* Environment Map = ??? Tris
 * Player Model = 2000 Tris
 * NPC Models = 1000 Tris
 * Environment Props = 500 Tris
 * Quest Props = 200 Tris
-* Environment Map = ??? Tris
 
-To best explain the decisions...
+The reason we have chosen to spread out the Polycount into a tire list instead of them all fitting into one category is that while we want a low poly style for our game low poly models can prove to be quite finicky during things like animation. So, we have tiered the polycount based on both the movement the model is expected to endure as well as the overall size of the model. So, at the top of the polycount tiers we have the player model since it will be doing the most movement and will also be in the players' vision constantly and so he needs to look and run smother than the other game elements as anything off about the model will be instantly noticeable by the player so we put the model at 2000 Tris to account for this. Next, we have the NPC models that will be expected to move a little though not as much as the player model also since they won't be constantly viewed by the player and are quite large, we can afford the lower amount of 1000 Tris. Next, we have the environment props that will be experiencing no movement and as such vertices won't pop out randomly and we can use a lower polycount of 500 Tris. Finally, the quest props are the smallest props in the game and are items the player can acquire for or from the quest and so due to their size, they have the lowest polycount of 200 Tris. 
 
-The below mood boards are to indicate the visual style for the respective categories and how they may look with their tri limitations.
+The mood boards below indicate the visual style for the respective categories and how they may look with their tri limitations.
 
 **NPC Mood Board:**
 
@@ -34,9 +34,12 @@ The below mood boards are to indicate the visual style for the respective catego
 
 ![Environment MoodBoard](https://user-images.githubusercontent.com/128340411/229330633-5e5f0422-a390-4b0c-96d8-2e67e9aec0b4.png)
 
+## Official Pinterest Collab Board ##
+https://pin.it/6GAPaFS
+
 ## Shape language ##
 
-Similarly to Animal Crossing, a rounded shape language will be used. However, with the twist of the designs being low-poly. The models and props will not have texture sheet but rather will consist of few flat colours across the tris.
+Similarly to Animal Crossing, a rounded shape language will be used, however, with the twist of the designs being low-poly. The models and props will not have texture sheets but consist of flat colours across the tris.
 
 ## Fonts ##
 
