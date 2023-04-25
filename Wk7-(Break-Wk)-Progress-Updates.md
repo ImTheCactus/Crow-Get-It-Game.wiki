@@ -100,12 +100,12 @@ _**Date Submitted:**_ Type here...
 
 _**What I’ve been working on…**_
 
-This week I wanted to continue on the scripting for the interaction but was unable to continue where i left off. from here I went to upload the cawson model to create the prefab for them but the model animations werent quite ready so i tested it with mush. upon upload we discoverd that the models z axis needs to face the forwards direction on the model for the code reguarding the camera to work smoothly so we promptly changed that
+This week I wanted to continue on the scripting for the interaction but was unable to continue where i left off. from here I went to upload the cawson model to create the prefab for them but the model animations werent quite ready so i tested it with mush. upon upload we discoverd that the models z axis needs to face the forwards direction on the model for the code reguarding the camera to work smoothly so we promptly changed that.
 
 _**What I’m doing next…**_
 
-I will be working on 
+I will be working on importing the new cawson model and be uploading the animations to it.
 
 _**Anything blocking me…**_
 
-Type here...
+the only thing is getting the correct orientation for the models.
