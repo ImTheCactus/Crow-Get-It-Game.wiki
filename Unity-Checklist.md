@@ -4,32 +4,32 @@ This page to provide check-list before building the game in unity - as in before
 
 ## Scenes ##
 
-Type here...
+- Type here...
 
 ## Prefabs ##
 
 **Characters:**
 
-Cawson the Crow (Player)
+- Cawson the Crow (Player)
 
-Mush the Raccoon (NPC)
+- Mush the Raccoon (NPC)
 
-Choc "Chip" the Bear (NPC)
+- Choc "Chip" the Bear (NPC)
 
-_ the Fox (NPC)
+- _ the Fox (NPC)
 
-_ the Gecko (NPC)
+- _ the Gecko (NPC)
 
-_ the Monster (Boss)
+- _ the Monster (Boss)
 
 **Entities:**
 
-Type here...
+- Type here...
 
 **Modular:**
 
-Type here...
+- Type here...
 
 **Props:**
 
-Type here...
+- Type here...
