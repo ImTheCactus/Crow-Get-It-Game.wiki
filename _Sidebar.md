@@ -10,7 +10,7 @@
 [[ Style Guide | Style Guide ]]
 
 
-[[ Character Profiles | Character Profiles ]]
+[[ NPC Profiles | NPC Profiles ]]
 
 
 [[ Quests | Quests ]]
