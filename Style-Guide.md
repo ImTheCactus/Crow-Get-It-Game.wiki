@@ -24,7 +24,7 @@ To achieve this mood, a creamy palette with warm undertones will work effectivel
 
 The reason we have chosen to spread out the tri count into a tier list instead of them all fitting into one category is that while we want a low poly style for our game low poly models can prove to be quite finicky during things like animation. We have tiered the polycount based on both the movement the model is expected to endure, as well as the overall size of the model.
 
-At the top of list we have the player model since it will be doing the most movement and will also be in the players' vision constantly therefore, he needs to look and run smoother than the other game elements. Anything seemingly 'off' about the model will be instantly noticeable by the player. To ensure this doesn't happen, we put the model at 2000 tris.
+At the top of the list, we have the player model since it will be doing the most movement and will also be in the players' vision constantly therefore, he needs to look and run smoother than the other game elements. Anything seemingly 'off' about the model will be instantly noticeable by the player. To ensure this doesn't happen, we put the model at 2000 tris.
 
 Next, we have the NPC models that will be expected to move a little - not as much as the player model. Also as they won't be constantly viewed by the player and are quite large. Due to these reasons, we can afford the lower amount of 1000 Tris.
 
@@ -47,7 +47,9 @@ https://pin.it/6GAPaFS
 
 ## Shape language ##
 
-Similarly to Animal Crossing, a rounded shape language will be used, however, with the twist of the designs being low-poly. The models and props will not have texture sheets but consist of flat colours across the tris.
+Similarly, to Animal Crossing, one of our main inspiration games, we aim for the game to have a primarily rounded shape language. but we will have the added twist of having low-poly designs that will add some angles and points for a more natural rugged look as well as provide some visual interest to the models. This is because the models and props will not be having complicated texture sheets and patterns, but instead consist of flat colours applied across the tris.
+
+The design of the characters is intentionally chubby and round, as this is intended to convey an air of friendliness and approachability. By contrast, when it comes time to create the scarecrow, it will be designed to look the complete opposite. This stark contrast will instantly heighten the tone, mood, and atmosphere of the environment, making it much more eerie and unsettling.
 
 ## Fonts ##
 
