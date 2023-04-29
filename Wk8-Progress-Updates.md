@@ -34,11 +34,11 @@ Final selection of all small props:
 
 _**What I’m doing next…**_
 
-Type here…
+This week I will be polishing the terrain and wiki.
 
 _**Anything blocking me…**_
 
-Type here…
+I will need contributions from the team for the wiki to ensure it's complete before the due date.
 
 ***
 
