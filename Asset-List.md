@@ -14,6 +14,11 @@ This page provides an a full list of every asset used to create and embellish Cr
 
 ### 3D Environmental models ###
 
+* Grass1 (Small spiked variant)
+* Grass2 (Large spiked variant)
+* Grass3 (Small clover variant)
+* Grass4 (Medium clover variant)
+* Grass5 (Large clover variant)
 * Wheat1 (Standard variant)
 * Wheat2 (Curved variant)
 * Wheat3 (Cut variant)
