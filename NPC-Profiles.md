@@ -1,7 +1,5 @@
 This page provides an insight into the characters and who they are as individuals and what roles they play within the game.
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 **Name:** Choc “Chip”.
 
 **Species:** Grizzly bear.
@@ -12,6 +10,8 @@ This page provides an insight into the characters and who they are as individual
 2nd Quest: "Funny Honey" in this quest the player needs to go retrieve honey and bring it back to Choc Chip. This can only be achieved by completing the quest "bloom gloom" from Queenie.
 
 **Schedule:** Night-owl.
+
+![Choc-Chip-Compilation](https://user-images.githubusercontent.com/128340411/235303074-7278d635-3996-4a25-8686-731a19d9ea2c.gif)
 
 ***
 
@@ -24,6 +24,8 @@ This page provides an insight into the characters and who they are as individual
 **Quests Available:** 1st Quest: “Drop crop” in this quest the player needs to get fruit from the nearby tree. In order to complete this quest, the player must parkour up a tree to reach a fruit and then peck the stem so that the fruit drops to the floor. From there the player can gift the fruit to Mush and finish the quest. This quest introduces the player to the core mechanics of the game in a small and simple dose.
 
 **Schedule:** Night-owl.
+
+![Mush Compilation](https://user-images.githubusercontent.com/128340411/235303739-10795b91-fd11-4910-8bf5-9845db3ff5c5.png)
 
 ***
 
@@ -38,3 +40,5 @@ This page provides an insight into the characters and who they are as individual
 **Schedule:** Early-bird.
 
 **Quests Available:** "Bloom Gloom" In the quest Bloom Gloom the player needs to go and retrieve a bloomed flower as the flowers around Queenies hive haven't bloomed yet. When the player brings Queenie a bloomed flower she will give you honey in return.
+
+![Queenie Compilation](https://user-images.githubusercontent.com/128340411/235305393-1c4c4fc9-f66b-4b0e-9bea-7c8968ce4929.png)
