@@ -4,32 +4,55 @@ This page to provide check-list before building the game in unity - as in before
 
 ## Scenes ##
 
-- Type here...
+* Type here...
 
 ## Prefabs ##
 
 **Characters:**
 
-- Cawson the Crow (Player)
+* Cawson the Crow (Player)
 
-- Mush the Raccoon (NPC)
+* Mush the Raccoon (NPC)
 
-- Choc "Chip" the Bear (NPC)
+* Choc "Chip" the Bear (NPC)
 
-- _ the Fox (NPC)
+* _ the Fox (NPC)
 
-- _ the Gecko (NPC)
+* _ the Gecko (NPC)
 
-- _ the Monster (Boss)
+* _ the Scarecrow (Boss)
 
 **Entities:**
 
-- Type here...
-
-**Modular:**
-
-- Type here...
+* Type here...
 
 **Props:**
 
-- Type here...
+* Grass1 (Small spiked variant)
+* Grass2 (Large spiked variant)
+* Grass3 (Small clover variant)
+* Grass4 (Medium clover variant)
+* Grass5 (Large clover variant)
+* Wheat1 (Standard variant)
+* Wheat2 (Curved variant)
+* Wheat3 (Cut variant)
+* Rock1 (Extra small variant)
+* Rock2 (Small variant)
+* Rock3 (Medium variant)
+* Rock4 (Large variant)
+* Rock5 (Extra Large variant)
+* Pine1 (Standard variant)
+* Pine2 (Cut variant)
+* Pine3 (Curved variant)
+* Pine4 (Stump variant)
+* Pine5 (Cut stump variant)
+* Oak1 (Standard variant)
+* Oak2 (Cut variant)
+* Oak3 (Curved variant)
+* Oak4 (Stump variant)
+* Oak5 (Cut stump variant)
+* Birch1 (Standard variant)
+* Birch2 (Cut variant)
+* Birch3 (Curved variant)
+* Birch4 (Stump variant)
+* Birch5 (Cut stump variant)
