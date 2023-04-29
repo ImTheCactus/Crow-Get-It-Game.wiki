@@ -12,8 +12,7 @@ The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you 
 
 To achieve this mood, a creamy palette with warm undertones will work effectively.
 
-![](https://cdn.discordapp.com/attachments/1084791405119016991/1101420562317848626/Collection.png)
-![](https://cdn.discordapp.com/attachments/1073097966639927319/1101505429571391579/image.png)
+![Collection2](https://user-images.githubusercontent.com/128340411/235288661-2164a2e9-393f-40c9-87ac-f96da38d6005.png)
 
 ## Tri limitation ##
 
