@@ -1,7 +1,5 @@
 For this exercise, fill out the following information. It’s formatted as a scrum meeting so that they double as minutes and as preparation for the scrums themselves if individuals feel uncomfortable speaking up. Like any and all parts of the game development project - it is assessed. So be sure to provide plenty of detail and provide lots of examples. Include screenshots to illustrate your points clearly. Think of it as an expanded scrum showing your processes!
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## Sprint: Getting characters to move ##
 
 _**Name:**_ Emily Bullock
@@ -50,6 +48,8 @@ _**Anything blocking me…**_
 
 Nothing is blocking me at the moment.
 
+***
+
 _**Name:**_ Shiona Limerick
 
 _**Date Submitted:**_ 1/04/2023
@@ -88,7 +88,7 @@ _**What I’m doing next…**_
 
 next week im going to try fix the jump, and change the camera slighlty so that the angles suit a little better and its not looking too far down
 
-
 _**Anything blocking me…**_
-nothing for the moment
+
+nothing for the moment.
 
