@@ -10,7 +10,7 @@ The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you 
 
 ## Colour palette ##
 
-To achieve this mood, a creamy palette with warm undertones will work effectively.
+For the colour pallet for our game, we chose to stray from the stereotypical saturated colours of cartoony games like Animal Crossing. This is because we wanted a more mature and versatile pallet that would be for our later plans with the scarecrow in our game. So, we chose to desaturate the colours a bit to achieve this as well as make sure that the scene didn’t become complicated with all the saturated colours competing for the players' attention, we instead wanted to use the colours strategically to draw the players attention to what we want them to see. Not only did we desaturate the colours we also lightened them a tad as well to ensure they would not be too saturated when in-game as colours can shift from one program to another, so this also aided in us being able to control the consistency of the colours applied to our models easier. We also didn’t make them too light and make them go to pastel as we felt this would alter the theming of our game to a cutesier game which we did not want.
 
 ![Collection](https://user-images.githubusercontent.com/128340411/235298654-67f07309-fa32-4655-a8d3-e3c3012bd322.png)
 
