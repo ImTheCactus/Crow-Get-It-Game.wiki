@@ -12,7 +12,7 @@ The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you 
 
 To achieve this mood, a creamy palette with warm undertones will work effectively.
 
-![Collection2](https://user-images.githubusercontent.com/128340411/235288661-2164a2e9-393f-40c9-87ac-f96da38d6005.png)
+![Collection](https://user-images.githubusercontent.com/128340411/235298654-67f07309-fa32-4655-a8d3-e3c3012bd322.png)
 
 ## Tri limitation ##
 
@@ -80,6 +80,8 @@ The final logo was completed and designed by Jacinta
 The logo prototypes and development:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100317513583186030/image.png)
+
+![Logo Collection](https://user-images.githubusercontent.com/128340411/235298657-29676434-c4f9-4d0d-9caa-48be1ae4b413.png)
 
 Done by both Shiona and Jacinta
 
