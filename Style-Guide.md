@@ -1,7 +1,5 @@
 This page provides an insight into the design considerations across the game and any developments in style along the line.
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## Mood ##
 
 The overall mood of _Crow Get It_ is to be a calm, relaxing game. Something you can play when you want to time out. This game is inspired by games that share similar styles to _Animal Crossing: New Horizon_ or any of its predecessors. This particular _Animal Crossing_ influences aesthetic style whereas the whole franchise influences the play style.
@@ -16,7 +14,7 @@ For the colour palette for our game, we chose to stray from the stereotypical sa
 
 ## Tri limitation ##
 
-* Environment Map = ??? Tris
+* Environment Map = 600000 Tris
 * Player Model = 2000 Tris
 * NPC Models = 1000 Tris
 * Environment Props = 500 Tris
