@@ -22,22 +22,22 @@ Type here…
 
 ***
 
-_**Name:**_ Type here…
+_**Name:**_ Jacinta
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 1/5/23
 
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I worked mainly on the 5 minute experience. I worked on the storyboard and writing for the first fetch quest and was going to continue it to include choc chip and the second fetch quest however after discussion with my team we decided that the first quest for the 5 minute experience was enough. I also created the drawings of the quest items early in the week so that shiona could model them.
 
 _**What I’m doing next…**_
 
-Type here...
+This week I am going to create the mockup screenshot of the game and make the questionnaire for our testing day.
 
 _**Anything blocking me…**_
 
-Type here...
+Nothing is blocking me.
 
 ***
 
