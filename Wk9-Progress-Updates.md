@@ -41,21 +41,21 @@ Nothing is blocking me.
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 1/05/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+this week I added and finalized things for the styal guide wiki such as finishing the VelCrow logo, adding in Jacinta's fonts, expanding explanations on things etc... I also finished and textured the quest items needed for the first few quests for the game slice. finally, I have been continuing to work on the dwelling models with Cawson's, Mush's and Chip's being my priority.
 
 _**What I’m doing next…**_
 
-Type here...
+I am Continuing to work on the dwelling models as well as making sure I stay up to date on the wiki for the due date.
 
 _**Anything blocking me…**_
 
-Type here...
+nothing is blocking me at the moment any blocks were sorted during our online meeting today :)
 
 ***
 
