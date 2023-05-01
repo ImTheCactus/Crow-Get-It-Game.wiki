@@ -58,11 +58,11 @@ This week I worked on a map of the environment, a logo for the game and the titl
 
 _**What I’m doing next…**_
 
-Type here...
+Over the next week and break week I am going to work on the first 5 minute experience and the questionnaire in preparation for testing. For the 5 minute experience I am going to do a written and storyboarded experience so people can see visually what the experience should look like. this will also help in future to further design the environment from the character in the scene. I also need to draw the quest items for shiona so that she can model them for the game.
 
 _**Anything blocking me…**_
 
-Type here...
+Nothing is blocking me.
 
 ***
 
