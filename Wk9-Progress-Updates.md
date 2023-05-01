@@ -48,6 +48,9 @@ _**Date Submitted:**_ 1/05/2023
 _**What I’ve been working on…**_
 
 this week I added and finalized things for the styal guide wiki such as finishing the VelCrow logo, adding in Jacinta's fonts, expanding explanations on things etc... I also finished and textured the quest items needed for the first few quests for the game slice. finally, I have been continuing to work on the dwelling models with Cawson's, Mush's and Chip's being my priority.
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1100306185049083964/image.png)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1102409694225649707/image.png)
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1102410222779252767/image.png)
 
 _**What I’m doing next…**_
 
