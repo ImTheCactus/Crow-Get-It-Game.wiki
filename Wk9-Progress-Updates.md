@@ -30,6 +30,7 @@ _**Date Submitted:**_ 1/5/23
 _**What I’ve been working on…**_
 
 This week I worked mainly on the 5 minute experience. I worked on the storyboard and writing for the first fetch quest and was going to continue it to include choc chip and the second fetch quest however after discussion with my team we decided that the first quest for the 5 minute experience was enough. I also created the drawings of the quest items early in the week so that shiona could model them.
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099959096779747418/first_5_min_storyboard.jpg)
 
 _**What I’m doing next…**_
 
