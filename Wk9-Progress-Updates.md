@@ -62,18 +62,18 @@ nothing is blocking me at the moment any blocks were sorted during our online me
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Zachary Taylor
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 1/05/23
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I added in a menu that takes the player into the game and also lets them exit without having to alt + f4. I have also set up the scene to use yarnspinner but my interaction script doesnt work with it so ill need to focus on that this following week
 
 _**What I’m doing next…**_
 
-Type here...
+I will be doing the final construction of the game which will be, fixing the interaction script so that diologue runs, importing the diologue to the scripts, importing the new npc models items and dwellings, and having our final scene set for testing on monday
 
 _**Anything blocking me…**_
 
-Type here...
+the only things i need are the imports which i think are done from everyone
