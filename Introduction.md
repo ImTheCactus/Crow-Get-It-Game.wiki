@@ -51,4 +51,6 @@ There are no multiple game modes as the player will continually complete fetch q
 
 ![image](https://user-images.githubusercontent.com/127165102/235850735-a4039179-5341-4423-aa44-ecd9f4b00dca.png)
 
+## Storyboard of the 5 minute experience ##
+![](https://cdn.discordapp.com/attachments/1084791405119016991/1099959096779747418/first_5_min_storyboard.jpg)
 
