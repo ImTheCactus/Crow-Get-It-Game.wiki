@@ -49,6 +49,6 @@ There are no multiple game modes as the player will continually complete fetch q
 
 ## First 5 minute experience ##
 
-![image](https://user-images.githubusercontent.com/127165102/235850658-4416f959-7052-4082-bf03-9ac6febfae50.png)
+![image](https://user-images.githubusercontent.com/127165102/235850735-a4039179-5341-4423-aa44-ecd9f4b00dca.png)
 
 
