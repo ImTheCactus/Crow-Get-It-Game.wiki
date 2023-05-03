@@ -1,8 +1,33 @@
 **Code Standards**
 
-- Outlining what each part does by providing a basic description noted after "//".
+Pascal Case will be used for functions, methods and classes
 
-**Mechanics from Code**
+For example:
 
-- Movement script provides a 3D walk that collides with objects by raycasting to it.
-- Camera script uses Cinemachine to let the mouse control what direction the camera moves to.
+void PlayerInteract()
+MovePlayer()
+
+Camel Case will be used for variable naming, and variables will always be declared at the top of the page
+
+For example:
+
+public bool isGrounded
+public float moveSpeed
+
+**Commenting**
+
+Commenting the code will follow these conventions:
+
+Always start the comment the line above the corresponding code
+Proper punctuation within the code where acceptable ("doesn't", "aren't", "moveSpeed")
+No capital letters to start the comment
+One space between the // and the start of the comment
+No full stop at the end
+
+**Asset Naming**
+
+The naming convention for scripts, prefabs, materials etc. In the assets of the game project will always follow Pascal Casing.
+
+**File Formats**
+
+3D files will all be exported as .fbx
