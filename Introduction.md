@@ -59,6 +59,5 @@ A logo that reads "Crow Get It" with the options to play or exit the game. Press
 
 The interaction closes and you have the opportunity to go find a fruit. Pecking a fruit tree will prompt a peach to fall form the tree. You will have the option to pick up the fruit with E or nor pick it up at all. You run back through the forest and return to mush. You will have the option to give the fruit to mush or just say nevermind if you would like to keep the fruit. If you give the peach to mush he will give you a cork in return. its not clear what the cork is for yet but given your first experience it could come in handy later.
 
-## Storyboard of the 5 minute experience ##
 ![](https://cdn.discordapp.com/attachments/1084791405119016991/1099959096779747418/first_5_min_storyboard.jpg)
 
