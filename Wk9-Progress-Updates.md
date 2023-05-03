@@ -1,24 +1,44 @@
 For this exercise, fill out the following information. It’s formatted as a scrum meeting so that they double as minutes and as preparation for the scrums themselves if individuals feel uncomfortable speaking up. Like any and all parts of the game development project - it is assessed. So be sure to provide plenty of detail and provide lots of examples. Include screenshots to illustrate your points clearly. Think of it as an expanded scrum showing your processes!
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## Sprint: Type here… ##
 
-_**Name:**_ Type here…
+_**Name:**_ Emily Bullock
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 03/05/2023
 
 _**What I’ve been working on…**_
 
-Type here…
+This past week I polished the environment, ensuring that trees and other environmental props aren't where they should be. For instance, trees at the tops of peaks or where the rivers are.
+
+Chip's area:
+
+![Chip Home](https://user-images.githubusercontent.com/128340411/235845806-ef3d9c3e-9df5-401f-a175-c93981cec8b3.PNG)
+
+Mush's area:
+
+![Mush Home](https://user-images.githubusercontent.com/128340411/235845815-2b291383-7ac8-44b7-8bb8-c420f7fa7870.PNG)
+
+Sheep pasture:
+
+![Sheep Area](https://user-images.githubusercontent.com/128340411/235845821-052720bf-73c0-4012-a333-fe18d7d29985.PNG)
+
+Wheat maze:
+
+![Wheat Maze](https://user-images.githubusercontent.com/128340411/235845831-b07a32cc-99a7-4036-812a-07275698e36a.PNG)
+
+Birdseye view without environmental props:
+
+![Birdseye](https://user-images.githubusercontent.com/128340411/235845842-7e781e86-13ef-41f5-a376-a848bdc10a6e.PNG)
 
 _**What I’m doing next…**_
 
-Type here…
+This week my job will be to focus on polishing the wiki in preparation for the upcoming due date.
 
 _**Anything blocking me…**_
 
-Type here…
+The only thing that is blocking me from ensuring that the wiki is complete in time are the contributions needed from my team members. At this stage I need Zac to expand upon the Naming standards page and Jacinta to complete the Introduction page. Lastly, once this week is complete we can complete the week 10 progress updates page and the unity checklist to ensure it's accurate to what we've made and what we intend to make.
+
+I have provided resources for each of the pages that need completing for the team to use. Mostly these resources are specific examples of previous student's work and how we could use them as examples to improve our own wiki.
 
 ***
 
