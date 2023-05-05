@@ -35,7 +35,7 @@ This page provides an insight into the characters and who they are as individual
 
 **Personality:** Queenie is a hyperactive bee constantly muttering tasks to themselves which they need to delegate. They are easily distracted and interrupt their own thoughts with thoughts of tasks. Their flying and speech appear generally scattered or twitchy because they’re over worked and highly depended upon for their colony.
 
-**Quests Available:** Bloom Gloom
+**Quests Available:** Bloom Gloom.
 
 **Schedule:** Early-bird.
 
