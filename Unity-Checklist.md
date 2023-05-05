@@ -4,29 +4,23 @@ This page to provide check-list before building the game in unity - as in before
 
 ## Scenes ##
 
-* Type here...
+* Main Menu
+* Game Scene
 
 ## Prefabs ##
 
 **Characters:**
 
 * Cawson the Crow (Player)
-
 * Mush the Raccoon (NPC)
-
 * Choc "Chip" the Bear (NPC)
 
-* _ the Fox (NPC)
+**Quest Props:**
+* Peach (for Mush)
+* Honey (For Choc "Chip")
+* Cork (For unknown)
 
-* _ the Gecko (NPC)
-
-* _ the Scarecrow (Boss)
-
-**Entities:**
-
-* Type here...
-
-**Props:**
+**Environmental Props:**
 
 * Grass1 (Small spiked variant)
 * Grass2 (Large spiked variant)
