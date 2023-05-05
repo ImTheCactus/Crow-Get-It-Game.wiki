@@ -41,21 +41,25 @@ Nothing is blocking me at the moment
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Shiona Limerick
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 5/05/2023
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I finished the dwelling models for both Cawson and Mush and I also made a selection of mushroom models for future use in dwelling models and for the environment as well. all models have been saved as FBX files and put into the git hub.
+
+![](https://cdn.discordapp.com/attachments/1073097966639927319/1103993198944198676/image.png)
+![](https://cdn.discordapp.com/attachments/1084796914182131785/1103675029541113907/image.png)
+![](https://cdn.discordapp.com/attachments/1084796914182131785/1103675029947940935/image.png)
 
 _**What I’m doing next…**_
 
-Type here...
+now that I have the main 2 dwellings done for Cawson and Mush I aim to work towards completing the dwellings for Chip and then Queenie.
 
 _**Anything blocking me…**_
 
-Type here...
+nothing is blocking me at the moment
 
 ***
 
