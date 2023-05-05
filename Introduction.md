@@ -19,11 +19,11 @@ _Crow Get It_ is a  social simulator game designed to let the player relax after
 
 ## Ideally a mock up of a ‘screenshot’ ##
 
-Type here...
+Screenshot to be completed and submitted by Jacinta Wilson.
 
 ## A comparison ‘tagline’ is good - “it’s like Robot Unicorn Attack meets Flappy Bird” ##
 
-"A play style of Stardew Valley and the look of Animal Crossing and Untitled Goose Game"
+"A play style of Stardew Valley and the look of Animal Crossing and Untitled Goose Game."
 
 ***
 
@@ -49,15 +49,17 @@ There are no multiple game modes as the player will continually complete fetch q
 
 ## First 5 minute experience ##
 
-A logo that reads "Crow Get It" with the options to play or exit the game. Pressing play will land you in a world populated by pine, oak and birch trees. In the middle sits a small crow. Using WASD the crow will move, using the instinctive nature of other games. Pressing space will make the crow jump. You can explore the world and see rocks shrubs and fallen trees and not far in the distance you see a raccoon. Walking close to the raccoon you see exclamation points jittering next to its head. Upon being next to the raccoon you have the option to talk to him. Press E to talk
+The player opens to a logo that reads "Crow Get It". Options are offered to play or exit the game. Pressing play will land you in a world populated by pine, oak and birch trees. In the middle sits a small crow. Using WASD the crow will move and pressing space will make the crow jump. You can explore the world and see rocks shrubs and fallen trees and not far in the distance you see a raccoon. Walking close to the raccoon you see exclamation points jittering next to its head. Upon interacting with the raccoon you have the option to talk to him. Press E to talk, then the following text appears and the first quest begins.
 
-"hello..."
-"who are you?.."
-"oh, i am mush, you must be new here"
-"me? im just looking for some fruit to eat. the ones i want always grow too high on trees so i have to look for them on the floor. If only i could knock them down somehow..."
-"oh! maybe is you pecked (E) a fruit tree it would drop the fruit?"
+Mush: "Hello..."
 
-The interaction closes and you have the opportunity to go find a fruit. Pecking a fruit tree will prompt a peach to fall form the tree. You will have the option to pick up the fruit with E or nor pick it up at all. You run back through the forest and return to mush. You will have the option to give the fruit to mush or just say nevermind if you would like to keep the fruit. If you give the peach to mush he will give you a cork in return. its not clear what the cork is for yet but given your first experience it could come in handy later.
+Player: "Who are you?.."
 
-![](https://cdn.discordapp.com/attachments/1084791405119016991/1099959096779747418/first_5_min_storyboard.jpg)
+Mush: "Oh, I am mush, you must be new here... Me? I'm just looking for some fruit to eat. The ones I want always grow too high on trees so I have to look for them on the floor. If only I could knock them down somehow... Oh! maybe if you pecked (E) a fruit tree it would drop the fruit?"
+
+The interaction closes and you have the opportunity to go find a fruit. Pecking a fruit tree will prompt a peach to fall form the tree. The player will have the option to pick up the fruit with E or nor pick it up at all. Upon returning to Mush, the player will have the option to give the fruit to Mush or just say never mind if you would like to keep the fruit. If you give the peach to Mush he will give you a cork in return. It's not clear what the cork is for yet but given your first experience it could come in handy later.
+
+Below is a storyboard to visualise the experience:
+
+![Storyboard](https://user-images.githubusercontent.com/128340411/236413943-d39c6d27-ea01-4dcc-bf7c-8534f923fc2d.jpeg)
 
