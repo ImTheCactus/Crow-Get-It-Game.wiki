@@ -12,7 +12,7 @@ Mush: _“Hello...”_
 
 Player: _“Who are you?”_
 
-Mush: _“Oh, I am mush, you must be new here”. Oh, I’m looking some fruit to eat, the ones I want always grow too high on trees, so I have to look for them on the floor. If only I could knock them down somehow… Maybe if you pecked the tree for me, it would drop the fruit?”_
+Mush: _“Oh, I am Mush, you must be new here... Oh, I’m looking some fruit to eat, the ones I want always grow too high on trees, so I have to look for them on the floor. If only I could knock them down somehow… Maybe if you pecked the tree for me, it would drop the fruit?”_
 
 The conversation closes and this is when the blow image appear on screen:
 
