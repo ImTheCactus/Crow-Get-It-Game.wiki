@@ -67,13 +67,13 @@ Font Mood board:
 
 ## Logos ##
 
-we have two logos one for the game and one for the company.
+We have two logos one for the game and one for the company.
 
 Game Logo:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100277914253148212/image.png)
 
-The final logo was completed and designed by Jacinta
+Logo was completed and designed by Jacinta.
 
 The logo prototypes and development:
 
@@ -81,18 +81,18 @@ The logo prototypes and development:
 
 ![Logo Collection](https://user-images.githubusercontent.com/128340411/235298657-29676434-c4f9-4d0d-9caa-48be1ae4b413.png)
 
-Done by both Shiona and Jacinta
+Completed by both Shiona and Jacinta.
 
 Company Logo:
 
 ![](https://cdn.discordapp.com/attachments/1084791405119016991/1100306185049083964/image.png)
 
-The final logo was compleated and designed by Shiona
+The final logo was completed by Shiona.
 
-logo prototypes and development:
+Logo prototypes and development:
 
 ![](https://cdn.discordapp.com/attachments/1073097966639927319/1100315829360406600/image.png)
 
-Done by Shiona
+Completed by Shiona.
 
 
