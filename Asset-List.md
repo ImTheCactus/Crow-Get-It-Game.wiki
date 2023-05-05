@@ -70,10 +70,14 @@ This page provides an a full list of every asset used to create and embellish Cr
 
 ### C# Coding Scripts ###
 
-* Move (Player Ctrls)
-* Jump (Player Ctrls)
-* Interact (Player Ctrls)
-* Inventory (Player Ctrls)
+* Player Movement
+* Player Action
+* Player Interaction
+* Interactable
+* Main Menu
+* NPC
+* Dialogue
+* Third Person Camera
 
 ### UI Art (including dialogue) ###
 
