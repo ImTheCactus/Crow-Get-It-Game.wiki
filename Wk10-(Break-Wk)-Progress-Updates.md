@@ -4,21 +4,21 @@ For this exercise, fill out the following information. It’s formatted as a scr
 
 ## Sprint: Developing interactions regarding quests (Continued...) ##
 
-_**Name:**_ Type here…
+_**Name:**_ Emily Bullock
 
-_**Date Submitted:**_ Type here…
+_**Date Submitted:**_ 05/05/2023
 
 _**What I’ve been working on…**_
 
-Type here…
+This week I had one simple goal. That goal was to polish the wiki - to spell-check. I left the individual responses for the Progress Updates unedited as I thought that was not my place. Part of the polishing I did was 'neaten' any rough edges for instance, cropping images.
 
 _**What I’m doing next…**_
 
-Type here…
+Type here… (As we have not had the meeting to discuss this yet, I am unable to answer).
 
 _**Anything blocking me…**_
 
-Type here…
+Type here… (As we have not had the meeting to discuss this yet, I am unable to answer).
 
 ***
 
