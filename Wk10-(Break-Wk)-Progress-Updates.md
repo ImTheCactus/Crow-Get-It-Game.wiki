@@ -63,18 +63,18 @@ nothing is blocking me at the moment
 
 ***
 
-_**Name:**_ Type here...
+_**Name:**_ Zachary Taylor
 
-_**Date Submitted:**_ Type here...
+_**Date Submitted:**_ 6/5/23
 
 _**What I’ve been working on…**_
 
-Type here...
+This week I finished up everything needed for the test build. The interaction finally works, the dialogue plays and interacts with both the NPC's and the items they need to progress their dialogue. I also imported the recent changes such as the new dwellings and wrote out the new dialogue into the scrips so the play testing is as smooth as it can be for mondays class.
 
 _**What I’m doing next…**_
 
-Type here...
+polishing anything that needs work from the testing
 
 _**Anything blocking me…**_
 
-Type here...
+not for the moment
