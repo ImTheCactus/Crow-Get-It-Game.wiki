@@ -17,9 +17,9 @@ In terms of the game mechanics, there will be a day-night cycle which will influ
 
 _Crow Get It_ is a  social simulator game designed to let the player relax after a long day. Such a play style is inspired by _'Stardew Valley'_ (2016) , _'Animal Crossing: New Horizon'_ (2020) and _'Untitled Goose Game'_ (2019). It can be played as a single player and in multiplayer. In the case of there being two players it will be called "Attempted Murder" whereas three or more players is called a "Murder". Controls include moving with WASD, space to jump, click to interact with items and NPCs.
 
-## Ideally a mock up of a ‘screenshot’ ##
+## A mock up of a ‘screenshot’ ##
 
-Screenshot to be completed and submitted by Jacinta Wilson.
+![](https://cdn.discordapp.com/attachments/1084670744287526926/1104617841015136276/Untitled_Artwork.png)
 
 ## A comparison ‘tagline’ is good - “it’s like Robot Unicorn Attack meets Flappy Bird” ##
 
