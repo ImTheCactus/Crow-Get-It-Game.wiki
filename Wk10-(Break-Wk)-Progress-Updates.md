@@ -14,11 +14,11 @@ This week I had one simple goal. That goal was to polish the wiki - to spell-che
 
 _**What I’m doing next…**_
 
-Type here… (As we have not had the meeting to discuss this yet, I am unable to answer).
+This week my tasks are to apply colliders to the environmental props and to fix the hole in Cawson's head - fairly minor things to polish.
 
 _**Anything blocking me…**_
 
-Type here… (As we have not had the meeting to discuss this yet, I am unable to answer).
+At this stage there is nothing blocking me.
 
 ***
 
