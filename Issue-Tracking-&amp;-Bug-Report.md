@@ -43,6 +43,10 @@ Quest items not disappearing - LOW
 When the player finds and collects the quest item it does not disappear.
 STATUS = RESOLVED
 
+Cawson head hole - LOW
+Cawson has a hole in his head
+ISSUE STATUS - RESOLVED
+
 ## Feature Request Template ##
 MINIMAP
 A small visual map of the area the player is currently in. This will provide more guidance of accessible and unexplored areas. This is both a graphical and technical feature. Its likely that this will have graphical elements if it will be part of the UI and technical to get it implemented.
@@ -55,6 +59,6 @@ GLIDING OR FLYING
 Many players requested flying or gliding, since you are a bird many people wanted the ability to at least glide
 Graphical feature.
 
-MORE CHARACTER
+MORE CHARACTERS
 More characters/more NPC's, this will be added with further development of the game.
 Graphical and technical feature.
