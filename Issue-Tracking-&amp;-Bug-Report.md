@@ -23,40 +23,32 @@ This page explains and provides examples of how to address bugs for resolving. F
 •	Complete
 
 ## Issue Tracking Template ##
+Moving during interaction - HIGH
+Player is able to move away form NPC during an interaction. Player should be unable to move during interactions.
+STATUS = IN PROGRESS
 
->Use the following template when submitting issues in the issue tracker.
->
->**Describe the bug**
->A clear and concise description of what the bug is.
->
->**Version**
->- In which version/build of the game did this happen?
->(your builds should be somehow labelled - possibly just exe name)
->
->**To Reproduce**
->Steps to reproduce the behavior:
->1. Go to '...'
->2. Click on '....'
->3. Scroll down to '....'
->4. See error
->
->**Expected behavior**
->A clear and concise description of what you expected to happen.
->
->**Screenshots**
->If applicable, add screenshots to help explain your problem.
->
->**Desktop System (please complete the following information):**
->- OS: [e.g. Windows10, Windows8.1, MacOSX]
->
->**Additional context**
->Add any other context about the problem here.
+Control establishment - HIGH
+Need to include controls in the beginning of the game and particularly during interactions.
+STATUS = UNATTEMPTED
+
+Collider with rocks trees - MEDIUM
+Crow runs/falls through rocks and trees. A collider need to be added so the player doesnt fall through rocks or run through trees.
+ISSUE STATUS = RESOLVED
+
+Animation stops - LOW
+Cawson walking animation stops sometimes
+ISSUE STATUS = IN PROGRESS
+
+Quest items not disappearing - LOW
+When the player finds and collects the quest item it does not disappear.
+STATUS = RESOLVED
 
 ## Feature Request Template ##
->This is just a very basic template for submitting ideas for features or content that could be added to the game.
->
->**Describe the feature**
->-What is this feature request? Explain how it works and why it should be added to the game. (ie. player cosmetics, events, difficulty settings.)
->
->**Type of feature**
->- Is this technical, graphical or both?
+FOLIAGE
+Adding small animations such as leaves falling to add to the ambience of the game.
+
+GLIDING OR FLYING
+Many players requested flying or gliding, since you are a bird many people wanted the ability to at least glide
+
+MORE CHARACTER
+More characters/more NPC's, this will be added with further development of the game.
