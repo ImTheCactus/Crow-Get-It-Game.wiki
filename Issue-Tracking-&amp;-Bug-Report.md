@@ -22,7 +22,7 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 •	Complete
 
-## Issue Tracking Template ##
+## Issue Tracking ##
 Moving during interaction - HIGH
 Player is able to move away form NPC during an interaction. Player should be unable to move during interactions.
 STATUS = IN PROGRESS
@@ -47,7 +47,7 @@ Cawson head hole - LOW
 Cawson has a hole in his head
 ISSUE STATUS - RESOLVED
 
-## Feature Request Template ##
+## Feature Requests ##
 MINIMAP
 A small visual map of the area the player is currently in. This will provide more guidance of accessible and unexplored areas. This is both a graphical and technical feature. Its likely that this will have graphical elements if it will be part of the UI and technical to get it implemented.
 
