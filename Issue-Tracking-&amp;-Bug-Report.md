@@ -27,6 +27,10 @@ Moving during interaction - HIGH
 Player is able to move away form NPC during an interaction. Player should be unable to move during interactions.
 STATUS = IN PROGRESS
 
+Clicking during interaction breaks the game - HIGH
+If the player clicks during an interaction the game freezes and you have to exit to get it to work again.
+STATUS = UNATTEMPTED
+
 Control establishment - HIGH
 Need to include controls in the beginning of the game and particularly during interactions.
 STATUS = UNATTEMPTED
