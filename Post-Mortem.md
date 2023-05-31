@@ -29,6 +29,7 @@
 - Establish strengths and weaknesses at the beginning
 - Overestimate and underestimating how much time a task would take
 - No win lose condition, Boss not implemented
+- Didn't keep up with issue tracker
 
 # What we could have done differently # 
 - Focus more on tasks that would be implemented within semester instead of idealistic goals
@@ -46,5 +47,6 @@
 - Brainstorm in the beginning of what we want to achieve
 - Clear goal definition
 - Refine questionnaire
+- Keep up with issue tracker 
 
 
