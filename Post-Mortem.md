@@ -26,6 +26,7 @@
 - Help more in areas outside of comfort zones
 - Establish strenghts and weaknesses at the beginning
 - Playtest throughout the semester
+- overestimate and underestimating how much time a task would take
 
 # What we could have done differently # 
 - Focus more on tasks that would be implemented within semester instead of idealistic goals
