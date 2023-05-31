@@ -42,4 +42,9 @@
 - Focus on getting mechanics working before visuals
 - Script for what we tell players on test days
 - Playtest throughout the semester
+- Asset list at the beginning so we know what we need to do during semester.
+- Brainstorm in the beginning of what we want to achieve
+- Clear goal definition
+- Refine questionnaire
+
 
