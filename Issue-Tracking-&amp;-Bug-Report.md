@@ -43,6 +43,10 @@ Animation stops - LOW
 Cawson walking animation stops sometimes
 ISSUE STATUS = IN PROGRESS
 
+Collider with rocks trees - MEDIUM
+Crow runs/falls through rocks and trees. A collider need to be added so the player doesnt fall through rocks or run through trees.
+ISSUE STATUS = RESOLVED
+
 Quest items not disappearing - LOW
 When the player finds and collects the quest item it does not disappear.
 STATUS = RESOLVED
@@ -50,6 +54,20 @@ STATUS = RESOLVED
 Cawson head hole - LOW
 Cawson has a hole in his head
 ISSUE STATUS - RESOLVED
+
+Past resolved issues
+Movement controls
+Duplicate meshes inside NPC models
+Missing textures for some items. These were found an added 
+NPC animations 
+NPC orientation
+Relink crow controls
+Transition timings for animation
+Flower on Cawsons dwelling see through
+Camera glitch through the floor
+Font installation
+Wheat models causing lag
+Jump cancels movement when walking.
 
 ## Feature Requests ##
 MINIMAP
