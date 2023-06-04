@@ -55,6 +55,8 @@ Cawson head hole - LOW
 Cawson has a hole in his head
 ISSUE STATUS - RESOLVED
 
+Response font is not the same as the question font
+
 Past resolved issues
 - Movement controls
 - Duplicate meshes inside NPC models
