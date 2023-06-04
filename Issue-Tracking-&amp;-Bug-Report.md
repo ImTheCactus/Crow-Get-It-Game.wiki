@@ -56,18 +56,18 @@ Cawson has a hole in his head
 ISSUE STATUS - RESOLVED
 
 Past resolved issues
-Movement controls
-Duplicate meshes inside NPC models
-Missing textures for some items. These were found an added 
-NPC animations 
-NPC orientation
-Relink crow controls
-Transition timings for animation
-Flower on Cawsons dwelling see through
-Camera glitch through the floor
-Font installation
-Wheat models causing lag
-Jump cancels movement when walking.
+- Movement controls
+- Duplicate meshes inside NPC models
+- Missing textures for some items. These were found an added 
+- NPC animations 
+- NPC orientation
+- Relink crow controls
+- Transition timings for animation
+- Flower on Cawsons dwelling see through
+- Camera glitch through the floor
+- Font installation
+- Wheat models causing lag
+- Jump cancels movement when walking.
 
 ## Feature Requests ##
 MINIMAP
