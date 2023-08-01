@@ -4,44 +4,44 @@ This page provides an a full list of every asset used to create and embellish Cr
 
 ### 3D Character models ###
 
-* Cawson.FBX (Player)
-* Chip.FBX (NPC)
-* Mush.FBX (NPC)
-* Queenie.FBX (NPC)
-* Scarecrow.FBX (NPC)
-* UnnamedFox.FBX (NPC)
-* UnnamedGecko.FBX (NPC)
+* Cawson.FBX
+* Chip.FBX
+* Mush.FBX
+* Queenie.FBX
+* Scarecrow.FBX
+* UnnamedFox.FBX
+* UnnamedGecko.FBX
 
 ### 3D Environmental models ###
 
-* Grass1.FBX (Small spiked variant)
-* Grass2.FBX (Large spiked variant)
-* Grass3.FBX (Small clover variant)
-* Grass4.FBX (Medium clover variant)
-* Grass5.FBX (Large clover variant)
-* Wheat1.FBX (Standard variant)
-* Wheat2.FBX (Curved variant)
-* Wheat3.FBX (Cut variant)
-* Rock1.FBX (Extra small variant)
-* Rock2.FBX (Small variant)
-* Rock3.FBX (Medium variant)
-* Rock4.FBX (Large variant)
-* Rock5.FBX (Extra Large variant)
-* Pine1.FBX (Standard variant)
-* Pine2.FBX (Cut variant)
-* Pine3.FBX (Curved variant)
-* Pine4.FBX (Stump variant)
-* Pine5.FBX (Cut stump variant)
-* Oak1.FBX (Standard variant)
-* Oak2.FBX (Cut variant)
-* Oak3.FBX (Curved variant)
-* Oak4.FBX (Stump variant)
-* Oak5.FBX (Cut stump variant)
-* Birch1.FBX (Standard variant)
-* Birch2.FBX (Cut variant)
-* Birch3.FBX (Curved variant)
-* Birch4.FBX (Stump variant)
-* Birch5.FBX (Cut stump variant)
+* Grass1.FBX
+* Grass2.FBX 
+* Grass3.FBX
+* Grass4.FBX
+* Grass5.FBX
+* Wheat1.FBX
+* Wheat2.FBX
+* Wheat3.FBX
+* Rock1.FBX
+* Rock2.FBX
+* Rock3.FBX
+* Rock4.FBX
+* Rock5.FBX
+* Pine1.FBX
+* Pine2.FBX
+* Pine3.FBX
+* Pine4.FBX
+* Pine5.FBX
+* Oak1.FBX
+* Oak2.FBX
+* Oak3.FBX
+* Oak4.FBX
+* Oak5.FBX
+* Birch1.FBX
+* Birch2.FBX
+* Birch3.FBX
+* Birch4.FBX
+* Birch5.FBX
 * BerryBush1.FBX
 * BerryBush2.FBX
 * BerryBush3.FBX
@@ -71,18 +71,20 @@ This page provides an a full list of every asset used to create and embellish Cr
 * TreeMushroom7.FBX
 * TreeMushroom8.FBX
 
-* NestTree.FBX (Cawson's Dwelling)
-* FallenLog.FBX (Mush's Dwelling)
-* Cave.FBX (Chip's Dwelling)
-* Beehive.FBX (Queenie's Dwelling)
-* ___.FBX (Unnamed Fox's Dwelling)
-* ___.FBX (Unnamed Gecko's Dwelling)
+* CawsonDwelling.FBX
+* MushDwelling.FBX
+* ChipDwelling.FBX
+* QueenieDwelling.FBX
+* ___Dwelling.FBX (Unnamed Fox's Dwelling)
+* ___Dwelling.FBX (Unnamed Gecko's Dwelling)
+* ___Dwelling.FBX (Unnamed Otter's Dwelling)
 
 * Peach.FBX (Quest Item: Mush)
 * Flowers.FBX (Quest Item: Queenie)
 * Honey.FBX (Quest Item: Choc Chip)
 * ___.FBX (Quest Item: Unnamed Fox)
 * ___.FBX (Quest Item: Unnamed Gecko)
+* ___.FBX (Quest Item: Unnamed Otter)
 * Wrench.FBX (Quest Item: Unnamed Scarecrow)
 
 ### Animations (including cycles) ###
@@ -93,9 +95,10 @@ This page provides an a full list of every asset used to create and embellish Cr
 * CawsonPeck.FBX
 * ChipIdle.FBX
 * MushIdle.FBX
-* ScarecrowIdle.FBX
 * UnnamedFoxIdle.FBX
 * UnnamedGeckoIdle.FBX
+* UnnamedOtterIdle.FBX
+* ScarecrowIdle.FBX
 
 ### C# Coding Scripts ###
 
