@@ -8,7 +8,7 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Queen Bee (NPC)
 * Scarecrow (NPC)
 * Unnamed Fox (NPC)
-* Unnamed Gecki (NPC)
+* Unnamed Gecko (NPC)
 
 ### 3D Environmental models ###
 
