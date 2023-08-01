@@ -22,6 +22,8 @@ Commenting the code will follow these conventions:
 * Proper punctuation within the code where acceptable ("doesn't", "aren't", "moveSpeed").
 * Capital letters to start the comment and full stop at the end.
 
+For instance; //Code below doesn't work.
+
 ## Asset Naming ##
 
 Assets (including files like FBX exports, scripts, prefabs and materials) will use Pascal Casing and the following conventions.
