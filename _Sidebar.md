@@ -37,7 +37,7 @@
 [[ Wk10 (Break Wk) Progress Updates | Wk10 (Break Wk) Progress Updates ]]
 
 
-[[ Issue Tracking & Bug Report | Issue Tracking & Bug Report ]]
+[[ Issue Tracking &amp; Bug Report | Issue Tracking & Bug Report ]]
 
 
 [[ Unity Checklist | Unity Checklist ]]
