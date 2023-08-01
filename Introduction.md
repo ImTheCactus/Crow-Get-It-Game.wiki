@@ -1,15 +1,12 @@
-**Welcome to the Crow-Get-It-Game wiki!**
-
 This page provides an introductory glance into what Crow Get It is and what it has to offer.
 
 > This page is incomplete. The following information needs to be fulfilled.
 
 ## What is the game? ##
+
 ### A description of what the player does - the Main Mechanic(s) ###
 
-As the player, you're small crow who can explore and collect items from the environment. You can trade items with other forest folk and earn better items and get food from the friendly townspeople. However, be ware of the dangers that lurk within this mysterious forest... Some spirits aren't very friendly to new-comers, particularly crows. Such a spirit is the scarecrow!
-
-
+As the player, you're small crow who can explore and collect items from the environment. You can trade items with other [[forest folk | NPC Profiles & Quests ]] and earn better items and get food from the [[friendly townspeople | NPC Profiles & Quests ]]. However, be ware of the dangers that lurk within this mysterious forest... Some spirits aren't very friendly to new-comers, particularly crows. Such a spirit is the scarecrow!
 
 In terms of the game mechanics, there will be a day-night cycle which will influence NPC schedules. Said schedules will allow the player to be able to find the NPC and what they have available in that day. NPCs will be available at varying times of day; morning, noon and night. For instance, Mush the Raccoon will be active during the night whereas Choc "Chip" the Bear will be only available during the day.
 
@@ -19,10 +16,10 @@ In terms of the game mechanics, there will be a day-night cycle which will influ
 
 _Crow Get It_ is a  social simulator game designed to let the player relax after a long day. Such a play style is inspired by _'Stardew Valley'_ (2016) , _'Animal Crossing: New Horizon'_ (2020) and _'Untitled Goose Game'_ (2019). It can be played as a single player and in multiplayer. In the case of there being two players it will be called "Attempted Murder" whereas three or more players is called a "Murder". Controls include moving with WASD, space to jump, click to interact with items and NPCs.
 
-## A mock up of a ‘screenshot’ ##
+## A mock up of a screenshot ##
 
 ![](https://cdn.discordapp.com/attachments/1084670744287526926/1104617841015136276/Untitled_Artwork.png)
 
-## A comparison ‘tagline’ is good - “it’s like Robot Unicorn Attack meets Flappy Bird” ##
+## A comparison tagline ##
 
 "A play style of Stardew Valley and the look of Animal Crossing and Untitled Goose Game."
