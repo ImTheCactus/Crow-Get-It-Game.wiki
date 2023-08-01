@@ -40,10 +40,48 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Birch3 (Curved variant)
 * Birch4 (Stump variant)
 * Birch5 (Cut stump variant)
+* BerryBush1
+* BerryBush2
+* BerryBush3
+* BerryBush4
+* BerryBush5
+* BerryBush6
+* Bush1
+* Bush2
+* Bush3
+* Bush4
+* Bush5
+* Bush6
+* FlatMushroom1
+* FlatMushroom2
+* FlatMushroom3
+* FlatMushroom4
+* RoundMushroom1
+* RoundMushroom2
+* RoundMushroom3
+* RoundMushroom4
+* TreeMushroom1
+* TreeMushroom2
+* TreeMushroom3
+* TreeMushroom4
+* TreeMushroom5
+* TreeMushroom6
+* TreeMushroom7
+* TreeMushroom8
+
+* Nest Tree (Cawson's Dwelling)
+* Fallen Log (Mush's Dwelling)
+* Cave (Chip's Dwelling)
 * Beehive (Queenie's Dwelling)
+* ___ (Unnamed Fox's Dwelling)
+* ___ (Unnamed Gecko's Dwelling)
+
 * Peach (Quest Item: Mush)
 * Flowers (Quest Item: Queenie)
 * Honey (Quest Item: Choc Chip)
+* ___ (Quest Item: Unnamed Fox)
+* ___ (Quest Item: Unnamed Gecko)
+* Wrench (Quest Item: Unnamed Scarecrow)
 
 ### Animations (including cycles) ###
 
