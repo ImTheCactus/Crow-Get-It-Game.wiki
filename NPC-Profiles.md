@@ -1,5 +1,7 @@
 This page provides an insight into the characters and who they are as individuals and what roles they play within the game.
 
+> This page is incomplete. The following information needs to be fulfilled.
+
 **Name:** Choc “Chip”.
 
 **Species:** Grizzly bear.
