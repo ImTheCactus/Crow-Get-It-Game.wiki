@@ -4,13 +4,13 @@
 [[ Asset List | Asset List ]]
 
 
+[[ Style Guide | Style Guide ]]
+
+
 [[ Production Standards | Production Standards ]]
 
 
 [[ Naming Standards | Naming Standards ]]
-
-
-[[ Style Guide | Style Guide ]]
 
 
 [[ NPC Profiles & Quests | NPC Profiles & Quests ]]
