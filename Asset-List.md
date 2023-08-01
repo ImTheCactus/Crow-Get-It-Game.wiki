@@ -6,9 +6,9 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Choc "Chip" the Bear (NPC)
 * Mush the Raccoon (NPC)
 * Queen Bee (NPC)
-* Scarecrow (Boss) - HP Stage 1
-* Scarecrow (Boss) - HP Stage 2
-* Scarecrow (Boss) - HP Stage 3
+* Scarecrow (NPC)
+* Unnamed Fox (NPC)
+* Unnamed Gecki (NPC)
 
 ### 3D Environmental models ###
 
@@ -25,7 +25,6 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Rock3 (Medium variant)
 * Rock4 (Large variant)
 * Rock5 (Extra Large variant)
-* Logs
 * Pine1 (Standard variant)
 * Pine2 (Cut variant)
 * Pine3 (Curved variant)
@@ -41,10 +40,7 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Birch3 (Curved variant)
 * Birch4 (Stump variant)
 * Birch5 (Cut stump variant)
-* Pond
-* Ducks
-* Dam
-* Beehive
+* Beehive (Queenie's Dwelling)
 * Peach (Quest Item: Mush)
 * Flowers (Quest Item: Queenie)
 * Honey (Quest Item: Choc Chip)
@@ -57,16 +53,9 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Cawson the Crow (Player) - Peck
 * Choc "Chip" the Bear (NPC) - Idle
 * Mush the Raccoon (NPC) - Idle
-* Scarecrow (Boss) - HP Stage 1 - Idle
-* Scarecrow (Boss) - HP Stage 1 - Move
-* Scarecrow (Boss) - HP Stage 1 - Attack
-* Scarecrow (Boss) - HP Stage 2 - Idle
-* Scarecrow (Boss) - HP Stage 2 - Move
-* Scarecrow (Boss) - HP Stage 2 - Attack
-* Scarecrow (Boss) - HP Stage 3 - Idle
-* Scarecrow (Boss) - HP Stage 3 - Move
-* Scarecrow (Boss) - HP Stage 3 - Attack
-
+* Scarecrow (NPC) - Idle
+* Unnamed Fox (NPC) - Idle
+* Unnamed Gecko (NPC) - Idle
 
 ### C# Coding Scripts ###
 
@@ -89,5 +78,6 @@ This page provides an a full list of every asset used to create and embellish Cr
 ### Particle effects ###
 
 * Bee Swarm
-* Leaves falling
-* Leaves wind
+* Leaves falling 1 (Pine variant)
+* Leaves falling 1 (Oak variant)
+* Leaves falling 1 (Birch variant)
