@@ -4,7 +4,7 @@
 [[ Introduction | Introduction ]]
 
 
-[[ 5 Minute Experience | 5 Minute Experience ]]
+[[ 5 Min Experience | 5 Min Experience ]]
 
 
 [[ Why play it? | Why play it? ]]
