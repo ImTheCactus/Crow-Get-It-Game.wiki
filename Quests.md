@@ -1,5 +1,7 @@
 This page provides an informative glance into what gameplay the player can expect in terms of playable quests.
 
+> This page is incomplete. The following information needs to be fulfilled.
+
 **Game introduction:**
 
 Player will learn the controls by walking and jumping which is keybound to WASD and space respectively. The player is encouraged to move and run around in their introduction to the game. The player will be guided towards mush by crow footprints projected onto the ground. Mush will show that they have a quest available by a small double exclamation signalling they have a quest. The player will be prompted to click on the Mush the raccoon showing the text “talk to raccoon?”. Mush will be digging around in a hollowed log and the player will surprise them.
