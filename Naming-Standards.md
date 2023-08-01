@@ -1,3 +1,5 @@
+> This page is incomplete. The following information needs to be fulfilled.
+
 ## Code Standards ##
 
 Pascal Case will be used for functions, methods and classes
