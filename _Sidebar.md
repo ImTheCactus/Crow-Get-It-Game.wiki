@@ -13,7 +13,7 @@
 [[ Style Guide | Style Guide ]]
 
 
-[[ NPC Profiles | NPC Profiles ]]
+[[ NPC Profiles & Quests | NPC Profiles & Quests ]]
 
 
 [[ Issue Tracking &amp; Bug Report | Issue Tracking &amp; Bug Report ]]
