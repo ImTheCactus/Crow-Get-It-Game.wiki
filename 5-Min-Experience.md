@@ -12,9 +12,9 @@
 
 ## First 5 minute experience ##
 
-The player opens to a logo that reads "Crow Get It". Options are offered to play or exit the game. Pressing play will land you in a world populated by pine, oak and birch trees. In the middle sits a small crow. Using WASD the crow will move and pressing space will make the crow jump. You can explore the world and see rocks shrubs and fallen trees and not far in the distance you see a raccoon. Walking close to the raccoon you see exclamation points jittering next to its head. Upon interacting with the raccoon you have the option to talk to him. Press E to talk, then the following text appears and the first quest begins.
+The player opens to a logo that reads "Crow Get It". Options are offered to play or exit the game. Pressing play will land you in a world populated by pine, oak and birch trees. In the middle sits a small crow. Using WASD the crow will move and pressing space will make the crow jump. You can explore the world and see rocks shrubs and fallen trees and not far in the distance you see a [[ raccoon || NPC Profiles & Quests ]]. Walking close to the raccoon you see exclamation points jittering next to its head. Upon interacting with the raccoon you have the option to talk to him. Press E to talk, then the following text appears and the first quest begins.
 
-Mush: "Hello..."
+[[ Mush || NPC Profiles & Quests ]]: "Hello..."
 
 Player: "Who are you?.."
 
