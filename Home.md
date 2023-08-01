@@ -12,6 +12,11 @@ This game project is made possible through the collaboration of...
 
 ## Contents ##
 
+[[ Home | Home ]]
+
+* Credits
+* Contents
+
 [[ Introduction | Introduction ]]
 
 * What is the game?
@@ -19,7 +24,15 @@ This game project is made possible through the collaboration of...
 * A mock up of a 'screenshot'
 * A comparison 'tagline'
 * Why would anyone play it?
+
+[[ 5 Min Experience | 5 Min Experience ]]
+
 * What production/leadership roles will it need and are delegated?
+* First 5 minute experience
+
+[[ Why play it? | Why play it? ]]
+
+* Why play it?
 
 [[ Asset List | Asset List ]]
 
