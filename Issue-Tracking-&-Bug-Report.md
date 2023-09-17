@@ -24,6 +24,46 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 •	Complete
 
+## Steps for bug reporting ##
+
+**Step 1:** Describe the bug. Provide a clear and concise description of what the bug is.
+
+**Step 2:** Version. In which version/build of the game did this happen? (your builds should be somehow labelled - possibly just exe name)
+
+**Step 3:** To Reproduce. Steps to reproduce the behaviour:
+
+1. Go to '...'
+
+2. Click on '....'
+
+3. Scroll down to '....'
+
+4. See error
+
+**Step 4:** Expected behaviour. A clear and concise description of what you expected to happen.
+
+**Step 5:** Screenshots. If applicable, add screenshots to help explain your problem.
+
+**Step 6:** Desktop system details. OS: [e.g. Windows10, Windows8.1, MacOSX]
+
+**Step 7:** Additional context. Add any other context about the problem here.
+
+## Steps for requesting features##
+
+**Step 1:** Describe the feature. What is it? How would it impact the game?
+
+**Step 2:** Type of feature. Is the feature technical or graphical etc?
+
+.
+
+.
+
+.
+
+.
+
+**BELOW INFORMATION NEEDS TO BE MOVED TO THE ISSUES TAB**
+
 ## Issue Tracking ##
 Moving during interaction - HIGH
 Player is able to move away form NPC during an interaction. Player should be unable to move during interactions.
