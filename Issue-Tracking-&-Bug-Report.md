@@ -48,7 +48,7 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 **Step 7:** Additional context. Add any other context about the problem here.
 
-## Steps for requesting features##
+## Steps for requesting features ##
 
 **Step 1:** Describe the feature. What is it? How would it impact the game?
 
