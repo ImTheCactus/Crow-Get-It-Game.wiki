@@ -4,6 +4,12 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 ## Applicable Labels ##
 
+**Type of issue**
+
+•	Bug
+
+•	Feature Request
+
 **Priority** - Importance of the fix.
 
 •	Priority: Low
@@ -12,17 +18,11 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 •	Priority: High
 
-**Status** - What is the current status on the bug? Has anyone been notified/assigned to it?
+**Status** - What is the current status of the issue?
 
-•	Unassigned (No one is working on this bug)
-
-•	Assigned (Someone is working on this bug)
-
-•	Unattempted
+•	Not in progress
 
 •	In progress
-
-•	Complete
 
 ## Steps for bug reporting ##
 
