@@ -6,23 +6,23 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 **Type of issue**
 
-•	Bug
+* Bug
 
-•	Feature Request
+* Feature Request
 
 **Priority** - Importance of the fix.
 
-•	Priority: Low
+* Priority: Low
 
-•	Priority: Medium
+* Priority: Medium
 
-•	Priority: High
+* Priority: High
 
 **Status** - What is the current status of the issue?
 
-•	Not in progress
+* Not in progress
 
-•	In progress
+* In progress
 
 ## Steps for bug reporting ##
 
