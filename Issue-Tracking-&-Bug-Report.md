@@ -10,6 +10,8 @@ This page explains and provides examples of how to address bugs for resolving. F
 
 * Feature Request
 
+* Improvement
+
 **Priority** - Importance of the fix.
 
 * Priority: Low
