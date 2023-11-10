@@ -15,6 +15,10 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Home | Home ]]</summary><br>
 
+* [Credits](#Credits)
+
+
+
 * Credits
 * Contents
 </details>
