@@ -8,12 +8,14 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Chip.FBX
 * Mush.FBX
 * Queenie.FBX
+* Willow.FBX
+* Bubbles.FBX
+* Raph.FBX
 * Scarecrow.FBX
-* UnnamedFox.FBX
-* UnnamedGecko.FBX
 
 ### 3D Environmental models ###
 
+* Land.FBX
 * Grass1.FBX
 * Grass2.FBX 
 * Grass3.FBX
@@ -56,35 +58,52 @@ This page provides an a full list of every asset used to create and embellish Cr
 * Bush6.FBX
 * FlatMushroom1.FBX
 * FlatMushroom2.FBX
-* FlatMushroom3.FBX
-* FlatMushroom4.FBX
 * RoundMushroom1.FBX
 * RoundMushroom2.FBX
-* RoundMushroom3.FBX
-* RoundMushroom4.FBX
-* TreeMushroom1.FBX
-* TreeMushroom2.FBX
-* TreeMushroom3.FBX
-* TreeMushroom4.FBX
-* TreeMushroom5.FBX
-* TreeMushroom6.FBX
-* TreeMushroom7.FBX
-* TreeMushroom8.FBX
+* FlatGlowShroom1.FBX
+* FlatGlowShroom2.FBX
+* RoundGlowShroom1.FBX
+* RoundGlowShroom2.FBX
+* GlowWorm1.FBX
+* GlowWorm2.FBX
+* Cattails.FBX
+* DaisyFlowers.FBX
+* HayBale.FBX
+* HayPile.FBX
+* LilyPad1.FBX
+* LilyPad2.FBX
+* LilyPad3.FBX
+* Fence1.FBX
+* Fence2.FBX
+* Fence3.FBX
+* Fence4.FBX
+* Fence5.FBX
+* Fence6.FBX
+* Fence7.FBX
+* FenceSingle.FBX
+* ManualWrench.FBX
+* PicnicScene.FBX
+* PitchFork.FBX
+* SpikeyRock1.FBX
+* SpikeyRock2.FBX
+* Vine1.FBX
+* Vine2.FBX
 
 * CawsonDwelling.FBX
 * MushDwelling.FBX
 * ChipDwelling.FBX
 * QueenieDwelling.FBX
-* ___Dwelling.FBX (Unnamed Fox's Dwelling)
-* ___Dwelling.FBX (Unnamed Gecko's Dwelling)
-* ___Dwelling.FBX (Unnamed Otter's Dwelling)
+* WillowDwelling.FBX
+* BubblesDwelling.FBX
+* RaphDwelling.FBX
+* Barn.FBX (Scarecrow's dwelling)
 
 * Peach.FBX (Quest Item: Mush)
-* Flowers.FBX (Quest Item: Queenie)
+* Flower.FBX (Quest Item: Queenie)
 * Honey.FBX (Quest Item: Choc Chip)
-* ___.FBX (Quest Item: Unnamed Fox)
-* ___.FBX (Quest Item: Unnamed Gecko)
-* ___.FBX (Quest Item: Unnamed Otter)
+* Berry.FBX (Quest Item: Willow)
+* Firefly.FBX (Quest Item: Raph)
+* Urchin.FBX (Quest Item: Bubbles)
 * Wrench.FBX (Quest Item: Unnamed Scarecrow)
 
 ### Animations (including cycles) ###
@@ -95,28 +114,57 @@ This page provides an a full list of every asset used to create and embellish Cr
 * CawsonPeck.FBX
 * ChipIdle.FBX
 * MushIdle.FBX
-* UnnamedFoxIdle.FBX
-* UnnamedGeckoIdle.FBX
-* UnnamedOtterIdle.FBX
+* WillowIdle.FBX
+* RaphIdle.FBX
+* BubblesIdle.FBX
 * ScarecrowIdle.FBX
+* Exclamation sprite anim
+* Sparkle sprite anim
 
 ### C# Coding Scripts ###
 
+* ThirdPersonCamera.cs
+* EnterToInteract.cs
+* Interaction.cs
+* PlayerAction.cs
+* PlayerInteraction.cs
 * PlayerMovement.cs
-* PlayerAction.CS
-* PlayerInteraction.CS
-* Interactable.CS
-* MainMenu.CS
-* NPC.CS
-* Dialogue.CS
-* ThirdPersonCamera.CS
+* CaveCheckpoint.cs
+* CaveLight.cs
+* CustomYarnCommands.cs
+* Dialogue.cs
+* Interactable.cs
+* KeyToMainMenu.cs
+* MainMenu.cs
+* NPC.cs
+* QuestJournal.cs
+* QuestSprites.cs
+* TogglePause.cs
+* WaterTeleport.cs
 
-### UI Art (including dialogue) ###
+### UI ###
 
-* QuestDialogue.TXT
-* TextBox.
-* NPCIcons.PNG
-* QuestIcons.PNG
+* MainMenuButton sprite
+* Background sprite
+* BubblesDialogue sprite
+* ChipDialogue sprite
+* MushDialogue sprite
+* QueenieDialogue sprite
+* RaphDialogue sprite
+* SadScarecrowDialogue sprite
+* WillowDialogue sprite
+* TextBox sprite
+* QuestJournalButton sprite
+* QuestJournalBackground sprite
+* BubblesJournal sprite
+* ChipJournal sprite
+* MushJournal sprite
+* QueenieJournal sprite
+* RaphJournal sprite
+* ScarecrowButtonEyesJournal sprite
+* ScarecrowHatJournal sprite
+* ScarecrowHayJournal sprite
+* WillowJournal sprite
 
 ### Particle effects ###
 
