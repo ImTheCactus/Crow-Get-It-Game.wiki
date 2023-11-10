@@ -1,7 +1,5 @@
 This page provides an introductory glance into what Crow Get It is and what it has to offer.
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## What is the game? ##
 
 ### A description of what the player does - the Main Mechanic(s) ###
