@@ -63,7 +63,3 @@ To break down skin weights, here is a short video explaining them and showing ho
 A Maya scene set up should have the right lights, model rigged and positioned to face the Z-axis and have a frame rate of 30 frames a second with each animation cycle only lasting 30 frames (which is - you guessed it - one second long). It should also be noticed that the organisation of the files is the same as the layers. This is very helpful as it makes it simple to hide the three groups or not be able to move them around - particularly important when it comes to animating. Not only this, but when it comes to animating cycles like idling, walking etc, it's important that the frame on which it ends is the same as which it starts so that it transitions smoothly. It's clear in this old version of Cawson's idle animation that this layer of polish hasn't been applied but it's as simple as copying the first selected frames and pasting them in the last frame.
 
 ![CawsonIdleAnim](https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/ac3bb41d-8101-4715-88c6-b105aa109af6)
-
-## Marketing ##
-
-Summary here...
