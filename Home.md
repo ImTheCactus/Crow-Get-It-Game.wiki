@@ -37,8 +37,8 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ 5 Min Experience | 5 Min Experience ]]</summary><br>
 
-* What production/leadership roles will it need and are delegated?
-* First 5 minute experience
+* [What production/leadership roles will it need and are delegated?](5-min-experience#what-production-leadership-roles-will-it-need-and-are-delegated)
+* [First 5 minute experience](5-min-experience#first-5-minute-experience)
 </details>
 
 
