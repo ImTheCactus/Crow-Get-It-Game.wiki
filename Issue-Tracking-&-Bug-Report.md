@@ -1,7 +1,5 @@
 This page explains and provides examples of how to address bugs for resolving. Follow the steps and input the relevant information in the Issues tab to submit the issue. The key steps are to provide the results from playtesting, use the template provided and apply the appropriate labels.
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## Applicable Labels ##
 
 **Type of issue**
