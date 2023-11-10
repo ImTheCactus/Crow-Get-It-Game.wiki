@@ -4,7 +4,9 @@ This page provides an insight into the characters and who they are as individual
 
 ## [[ Game introduction: | 5 Min Experience ]] ##
 
-Player will learn the controls by walking and jumping which is keybound to WASD and space respectively. The player is encouraged to move and run around in their introduction to the game. The player will be guided towards mush by crow footprints projected onto the ground. Mush will show that they have a quest available by a small double exclamation signalling they have a quest. The player will be prompted to click on the Mush the raccoon showing the text “talk to raccoon?”. Mush will be digging around in a hollowed log and the player will surprise them.
+Player will learn the controls by walking and jumping which is keybound to WASD and space respectively. The player is encouraged to move and run around in their introduction to the game. Mush will show that they have a quest available by a small double exclamation signalling they have a quest. The player will be prompted to click on the Mush the raccoon showing the text “Enter to interact”. Mush will be found bouncing idly beside their log.
+
+![background copy](https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/8e21c54b-66b2-401e-9284-9a2259610b57)
 
 ***
 
@@ -289,11 +291,11 @@ At this point, the player has crossed the river, and gone through the cave to fi
 `Cawson: It's okay. What do you need?`<br>
 `Scarecrow: I can't see, I'm hungry and if I go out in the field like this my head will burn...`
 
-<img align="right" width="12.5%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/515462ed-a156-4380-8294-b38c5ef990f7">
-
 **QUEST RECEIVED: HAY DAY**
 
 **QUEST RECEIVED: CUTE AS A BUTTON**
+
+<img align="right" width="10%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/515462ed-a156-4380-8294-b38c5ef990f7">
 
 **QUEST RECEIVED: HATS OFF**
 
