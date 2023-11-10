@@ -1,7 +1,5 @@
 This page provides an insight into the characters and who they are as individuals and what roles they play within the game. In addition, what gameplay the player can expect in terms of playable quests.
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## [[ Game introduction: | 5 Min Experience ]] ##
 
 Player will learn the controls by walking and jumping which is keybound to WASD and space respectively. The player is encouraged to move and run around in their introduction to the game. Mush will show that they have a quest available by a small double exclamation signalling they have a quest. The player will be prompted to click on the Mush the raccoon showing the text “Enter to interact”. Mush will be found bouncing idly beside their log.
