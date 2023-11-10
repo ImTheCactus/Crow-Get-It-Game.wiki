@@ -50,12 +50,12 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Asset List | Asset List ]]</summary><br>
 
-* 3D Character models
-* 3D Environmental models
-* 3D Animations
-* C# Coding scripts
-* UI Art
-* Particle effects
+* [3D Character models](asset-list#3d-character-models)
+* [3D Environmental models](asset-list#3d-environmental-models)
+* [3D Animations](asset-list#3d-animations)
+* [C# Coding scripts](asset-list#c#-coding-scripts)
+* [UI Art](asset-list#ui-art)
+* [Particle effects](asset-list#particle-effects)
 </details>
 
 
