@@ -78,13 +78,12 @@ Upon the player encountering the Chip the bear, the player will be able to see a
 `Chip: Hello!`<br>
 `Cawson: Hello, your friend Mush said that you need help with something.`<br>
 `Chip: Oh you know Much do you dear?`<br>
+<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/e7b0bbee-5d0e-48b8-9d78-f86d102da739">
 `Chip: Now that you bring it up, I've been craving some honey lately.`<br>
 `Chip: But it seems I can't remember where the hive was.`<br>
 `Chip: Do you mind getting me some? It has to be around here somewhere...`<br>
 `Cawson: Yeah I can go get you some.`<br>
 `Chip: Oh thank you sweetie!`
-
-<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/e7b0bbee-5d0e-48b8-9d78-f86d102da739">
 
 **QUEST RECEIVED: FUNNY HONEY**
 
@@ -120,11 +119,12 @@ At this point in the game, the player has just spoken to Chip and is trying to f
 The player can then respond with three options:<br>
 1. `What do you need me to do?` Explains the flower is large.<br>
 2. `Where should I look?` Suggests the flowers location.<br>
+
+<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/d4b2f844-816f-4356-9653-e431db62cc92">
+
 3. `See you soon!` Ends the dialogue.
 
 At which point the player starts the Bloom Gloom quest.
-
-<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/d4b2f844-816f-4356-9653-e431db62cc92">
 
 **QUEST RECEIVED: BLOOM GLOOM**
 
@@ -161,9 +161,8 @@ The player talks to Willow and the following dialogue occurs:
 `Cawson: What were you looking for?`<br>
 `Willow: I was looking for these pretty berries. I LOVE the colour of them and they're the SWEETEST berries I ever tasted!`<br>
 `Cawson: I'll see if I can find some.`<br>
-`Willow: If you wanna come back and say hi, I'll be under my tree.`
-
 <img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/3e60b82a-a792-4303-8eb1-78b448d44453">
+`Willow: If you wanna come back and say hi, I'll be under my tree.`
 
 **QUEST RECEIVED: VERY BERRY**
 
@@ -173,11 +172,13 @@ From here the player explores the environment until they find the berry bush beh
 `Willow: MMMM DELICIOUS! Just like I remember. Thank you so much!`<br>
 `Willow: You know, I heard that the farmer left his hat somewhere around here, maybe you can find a use for it?`
 
+This last line is related to the scarecrow quests and is worth keeping in-mind.
+
 ***
 
 # Bubbles Profile #
 
-<img align="right" height="500px" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/499ed9ef-d912-45c8-9564-69892688b44a">
+<img align="right" height="500px" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/0fbb96e0-dc66-47fb-a388-abd6d969b287">
 
 **Name:** Bubbles
 
@@ -199,15 +200,21 @@ Down the path from Chip, the player finds a cheeky otter playing in the water. T
 
 The player has just started the next quest: Searchin' Urchin.
 
-<img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/96c73213-5043-4d36-a19f-2c5469ac879d">
-
 **QUEST RECEIVED: SEARCHIN' URCHIN**
+
+<img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/96c73213-5043-4d36-a19f-2c5469ac879d">
 
 After following the lilypad parkour path down the river, the player finds the Urchin and then needs to hop back to Bubbles to return it. The following dialogue executes when the player has collected the urchin and talks to Bubbles.
 
 `Bubbles: You found one for me. Thankyou! *Blublub*`
 
 The quest is now complete and the player can now explore what's down the path and in that cave entrance.
+
+Additionally, the player can return to Bubbles to ask a question for the scarecrow quests:<br>
+`Bubbles: Hey you!`<br>
+`Bubbles: I saw something shiny near by here.`<br>
+`Bubbles: Like some big red eyes?`<br>
+`Bubbles: Maybe they were gems?`
 
 ***
 
@@ -225,13 +232,38 @@ The quest is now complete and the player can now explore what's down the path an
 
 ## Raph Fetch Quest: "Fire worm" ##
 
-Type here...
+Down the river, the player finds a cave entrance and walks through. Raph can be found hanging on the ball to the left of the entrance. When the player interacts with Raph, the following dialogue plays:
+
+`Raph: Hello...`<br>
+`Cawson: Who are you...`<br>
+`Raph: Who me?`<br>
+`Cawson: Who else?`<br>
+`Raph: I'm Raph!.`<br>
+`Raph: People don’t usually find this cave, how'd you get in?`
+
+The player can respond with either:<br>
+1. `From the river...`<br>
+2. `I just kinda wandered in.`<br>
+
+`Raph: Oh, well it's nice to have some company!`<br>
+`Player: Do you need anything?`<br>
+`Raph: Company and help! This is new for me. I'm really hungry but I haven’t seen any FIREFLIES recently. `<br>
+`Raph: They used to hang around down here but I think I scared them away higher in the cave...`<br>
+`Raph: You think you could get some for me?`<br>
+
+The player can respond with either:<br>
+1. `Of course!`
+2. `No I'm okay.`
 
 <img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/1229e7cb-d79d-4733-a0d6-7078dc2b1395">
 
 **QUEST RECEIVED: FIRE WORM**
 
-Type here...
+Beyond Raph is a glowing mushroom pathway, in order to reach the firefly, the player must hop from one mushroom to the next through the cave. Then collect the firefly and return to the player. Once completed, the following dialogue will play:
+
+`Raph: Oh wow! Thank you so much!`
+
+Now the quest is completed, a dialogue option from Raph is unlocked. This conversation relates to the location of the button eyes for the scarecrow's quest. It's worth keeping this in mind for said quest.
 
 ***
 
@@ -247,30 +279,46 @@ Type here...
 
 ## Scarecrow's Fetch Quest: "Hay day" ##
 
-Type here...
+At this point, the player has crossed the river, and gone through the cave to find the crop field and barn. Inside the barn is a sad and broken scarecrow. When the player interacts with the scarecrow, the following dialogue plays:
+
+`Scarecrow: ... Hay-lo...`<br>
+`Cawson: Are you okay?`<br>
+`Scarecrow: n-no the farmer, he took me from my field...`<br>
+`Cawson: Oh, is that why you look so distressed?`<br>
+`Scarecrow: HELP ME I'M SCARED CROW!`<br>
+`Cawson: It's okay. What do you need?`<br>
+`Scarecrow: I can't see, I'm hungry and if I go out in the field like this my head will burn...`
 
 <img align="right" width="12.5%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/515462ed-a156-4380-8294-b38c5ef990f7">
 
-**QUEST RECEIVED: **
-
-Type here...
-
-## Scarecrow's Fetch Quest: "Cute as a button" ##
-
-Type here...
-
-<img align="right" width="15%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/678e6d54-0b0e-4a2e-bb8b-485c0088a88b">
+**QUEST RECEIVED: HAY DAY**
 
 **QUEST RECEIVED: CUTE AS A BUTTON**
 
-Type here...
+**QUEST RECEIVED: HATS OFF**
+
+Each item suggested above is it's own quest and has different responses returned. The response from the scarecrow for collecting the hay is:
+
+`Scarecrow: Oh Thank you Crow.`<br>
+`Cawson: Do you need anymore?`<br>
+`Scarecrow: No thanks I'm stuffed!`
+
+## Scarecrow's Fetch Quest: "Cute as a button" ##
+
+<img align="right" width="15%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/678e6d54-0b0e-4a2e-bb8b-485c0088a88b">
+
+Each item suggested above is it's own quest and has different responses returned. The response from the scarecrow for collecting the hay is:
+
+`Scarecrow: Now that I have my eyes back I can see that you're as cute as... Well, my eyes!`<br>
+`Cawson: *Cawson blushes*`
 
 ## Scarecrow's Fetch Quest: "Hats off" ##
 
-Type here...
-
 <img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/84219c1c-42d8-4a87-b3aa-70d12dae5438">
 
-**QUEST RECEIVED: HATS OFF**
+`Scarecrow: You found my hat, now my head won't burn in the sun.`<br>
+`Scarecrow: Hats off to ya!`
 
-Type here...
+Once all three of the above items are collected, the player finishes the game and unlocks the final dialogue reading:
+
+`Scarecrow: Thanks crow you really are great, maybe even CAW-some. I can go and be outstanding in my field again!`
