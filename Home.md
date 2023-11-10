@@ -98,9 +98,9 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ NPC Profiles & Quests | NPC Profiles & Quests ]]</summary><br>
 
-* [Game introduction](npc-profiles-quests#game-introduction:)
-* [Mush's profile](npc-profiles-quests#)
-* Mush's quest
+* [Game introduction][[ NPC Profiles & Quests | NPC Profiles & Quests ]]
+* [Mush Summary](npc-profiles-quests#mush-summary)
+* Mush's quest](npc-profiles-quests#)
 * Choc Chip's profile
 * Choc Chip's quest
 * Queenie's profile
