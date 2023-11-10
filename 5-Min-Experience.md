@@ -1,5 +1,3 @@
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## What production/leadership roles will it need and are delegated? ##
 
 * Emily Bullock = 3D modeller, texturer, rigger, animator & Design lead
