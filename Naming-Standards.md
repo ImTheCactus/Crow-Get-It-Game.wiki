@@ -1,7 +1,5 @@
 This page explains the naming standards in all areas of the project.
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## Code Standards ##
 
 **Pascal Case** will be used for functions, methods and classes. For instance;
