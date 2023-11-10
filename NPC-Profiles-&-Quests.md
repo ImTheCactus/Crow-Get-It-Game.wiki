@@ -8,7 +8,9 @@ Player will learn the controls by walking and jumping which is keybound to WASD 
 
 ***
 
-## Mush Summary ##
+# Mush Profile #
+
+<img align="right" width="40%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/f70056c7-a843-4431-9b27-149d165ecede">
 
 **Name:** Mush.
 
@@ -17,10 +19,6 @@ Player will learn the controls by walking and jumping which is keybound to WASD 
 **Personality:** Mush is a sleepy raccoon who lazily stumbles through life. Most of the time Mush sleeps in their little log den and slowly meanders to food and water in the evenings. Along the way, Mush tends to trip over their own feet and fall over – usually rolling over with a plump thump.
 
 **Quests Available:** 1st Quest: “Drop crop” in this quest the player needs to get fruit from the nearby tree. In order to complete this quest, the player must parkour up a tree to reach a fruit and then peck the stem so that the fruit drops to the floor. From there the player can gift the fruit to Mush and finish the quest. This quest introduces the player to the core mechanics of the game in a small and simple dose.
-
-**Schedule:** Night-owl.
-
-![Mush Compilation](https://user-images.githubusercontent.com/128340411/235303739-10795b91-fd11-4910-8bf5-9845db3ff5c5.png)
 
 ## Mush Fetch Quest: "Drop Crop" ##
 
@@ -32,9 +30,9 @@ Player: _“Who are you?”_
 
 Mush: _“Oh, I am Mush, you must be new here... Oh, I’m looking some fruit to eat, the ones I want always grow too high on trees, so I have to look for them on the floor. If only I could knock them down somehow… Maybe if you pecked the tree for me, it would drop the fruit?”_
 
-The conversation closes and this is when the blow image appear on screen:
+The conversation closes there.
 
-![Drop Crop](https://user-images.githubusercontent.com/128340411/235306731-9651f91b-e23e-4e78-9374-ef175edd27ea.png)
+<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/6fe2a627-d8fd-4bea-9f77-86c208e67408">
 
 **QUEST RECEIVED: DROP CROP**
 
@@ -53,7 +51,9 @@ Interaction closes, Drop Crop is now complete.
 
 ***
 
-## Choc Chip Summary ##
+# Choc Chip Profile #
+
+<img align="right" width="40%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/db9c7eb8-3d6f-4276-96c5-fdd140a58019">
 
 **Name:** Choc “Chip”.
 
@@ -63,10 +63,6 @@ Interaction closes, Drop Crop is now complete.
 
 **Quests Available:** 
 2nd Quest: "Funny Honey" in this quest the player needs to go retrieve honey and bring it back to Choc Chip. This can only be achieved by completing the quest "bloom gloom" from Queenie.
-
-**Schedule:** Night-owl.
-
-![Choc-Chip-Compilation](https://user-images.githubusercontent.com/128340411/235303074-7278d635-3996-4a25-8686-731a19d9ea2c.gif)
 
 ## Choc Chip Fetch Quest: "Funny Honey" ##
 
@@ -84,9 +80,8 @@ Upon the player encountering the Chip the bear, the player will be able to see t
 Afterwards, the player returns to Choc Chip.
 
 * Chip: “Thankyou sweet, here have some, ___ for your troubles”
- 
 
-![Funny Honey](https://user-images.githubusercontent.com/128340411/235306728-c5b31067-9114-4b17-9bd6-4b049ae7c4a8.png)
+<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/e7b0bbee-5d0e-48b8-9d78-f86d102da739">
 
 **QUEST RECEIVED: FUNNY HONEY**
 
@@ -96,15 +91,17 @@ This leads the player to go on a journey to find the beehive. Upon finding the b
 
 **Meeting Queenie**
 
+<img align="left" width="12.5%" src="">
+
 * Queenie: “Hello ___”
 * Player: I'm looking for honey, can I have some?
 * Queenie: “I would but the worker bees can’t seem to find any blossomed flowers. If you bring some to us we can exchange them for honey”
 
-![Bloom Gloom](https://user-images.githubusercontent.com/128340411/235306730-d0abd5d2-df64-4009-96bd-68ce2e980ecc.png)
-
 ***
 
-## Queenie Summary ##
+# Queenie Profile #
+
+<img align="right" width="40%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/a73e4994-11c3-41ba-a875-29388b76c6df">
 
 **Name:** Queen Bee “Queenie”.
 
@@ -114,25 +111,47 @@ This leads the player to go on a journey to find the beehive. Upon finding the b
 
 **Quests Available:** Bloom Gloom.
 
-**Schedule:** Early-bird.
-
 **Quests Available:** "Bloom Gloom" In the quest Bloom Gloom the player needs to go and retrieve a bloomed flower as the flowers around Queenies hive haven't bloomed yet. When the player brings Queenie a bloomed flower she will give you honey in return.
 
-![Queenie Compilation](https://user-images.githubusercontent.com/128340411/235305393-1c4c4fc9-f66b-4b0e-9bea-7c8968ce4929.png)
-
 ## Queenie Fetch Quest: "Bloom Gloom" ##
+
+<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/d4b2f844-816f-4356-9653-e431db62cc92">
 
 **QUEST RECEIVED: BLOOM GLOOM**
 
 The player adventures around to find a small patch of flowers in an opening in the trees. They can pick the flowers and bring them back to Queenie!
 
-* Queenie: “Thankyou so much, here’s some honey, hunny”
+* Queenie: “Thank you so much, here’s some honey, hunny”
 
 The player does not need to get the quest Funny Hunny to receive the quest Bloom Gloom. It is possible the player may already have honey when they interact with choc chip. 
 
 ***
 
-## Type here... Summary ##
+# Willow Profile #
+
+<img align="right" width="30%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/c8c91f61-d2c2-454d-ba75-45cb45d8a8d6">
+
+**Name:** Willow.
+
+**Species:** Fox.
+
+**Personality:** Willow is a shy and spry little fox who's always bouncing with ideas - you just know she's always dreaming. More often than not, Willow can be found enjoying the sunshine outside her home with the soft wind flowing through her fur.
+
+**Quests Available:** Very Berry
+
+## Type here... Fetch Quest: "Very Berry" ##
+
+<img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/3e60b82a-a792-4303-8eb1-78b448d44453">
+
+**QUEST RECEIVED: VERY BERRY**
+
+Type here...
+
+***
+
+# Bubbles Profile #
+
+<img align="right" height="500px" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/499ed9ef-d912-45c8-9564-69892688b44a">
 
 **Name:** Type here...
 
@@ -142,21 +161,19 @@ The player does not need to get the quest Funny Hunny to receive the quest Bloom
 
 **Quests Available:** Type here...
 
-**Schedule:** Type here...
+## Type here... Fetch Quest: "Searchin' Urchin" ##
 
-NPC Compilation image here...
+<img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/96c73213-5043-4d36-a19f-2c5469ac879d">
 
-## Type here... Fetch Quest: "Type here" ##
-
-Type here...
-
-NPC Quest Received image here...
+**QUEST RECEIVED: SEARCHIN' URCHIN**
 
 Type here...
 
 ***
 
-## Type here... Summary ##
+# Raph Profile #
+
+<img align="right" width="40%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/8314cdfe-7fba-42ef-a3fe-bf76f2c69618">
 
 **Name:** Type here...
 
@@ -166,21 +183,19 @@ Type here...
 
 **Quests Available:** Type here...
 
-**Schedule:** Type here...
+## Type here... Fetch Quest: "Fire worm" ##
 
-NPC Compilation image here...
+<img align="right" width="25%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/1229e7cb-d79d-4733-a0d6-7078dc2b1395">
 
-## Type here... Fetch Quest: "Type here" ##
-
-Type here...
-
-NPC Quest Received image here...
+**QUEST RECEIVED: FIRE WORM**
 
 Type here...
 
 ***
 
-## Type here... Summary ##
+# Scarecrow Profile #
+
+<img align="right" width="40%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/ef0c8685-f8c1-46ef-a45e-cc72f7d5b9c2">
 
 **Name:** Type here...
 
@@ -190,40 +205,26 @@ Type here...
 
 **Quests Available:** Type here...
 
-**Schedule:** Type here...
-
-NPC Compilation image here...
-
 ## Type here... Fetch Quest: "Type here" ##
 
-Type here...
+<img align="right" width="12.5%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/515462ed-a156-4380-8294-b38c5ef990f7">
 
-NPC Quest Received image here...
-
-Type here...
-
-***
-
-## Type here... Summary ##
-
-**Name:** Type here...
-
-**Species:** Type here...
-
-**Personality:** Type here...
-
-**Quests Available:** Type here...
-
-**Schedule:** Type here...
-
-NPC Compilation image here...
-
-## Type here... Fetch Quest: "Type here" ##
+**QUEST RECEIVED: **
 
 Type here...
 
-NPC Quest Received image here...
+## Type here... Fetch Quest: "Cute as a button" ##
+
+<img align="right" width="15%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/678e6d54-0b0e-4a2e-bb8b-485c0088a88b">
+
+**QUEST RECEIVED: CUTE AS A BUTTON**
 
 Type here...
 
-***
+## Type here... Fetch Quest: "Hats off" ##
+
+<img align="right" width="20%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/84219c1c-42d8-4a87-b3aa-70d12dae5438">
+
+**QUEST RECEIVED: HATS OFF**
+
+Type here...
