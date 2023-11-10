@@ -2,7 +2,9 @@
 
 <img align="right" width="50%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/fae5cb8d-05cd-4955-adb8-6d4387061515">
 
-## Welcome to the Crow Get It wiki!
+## Credits ##
+
+_**Welcome to the Crow Get It wiki!**_
 
 This game project is made possible through the collaboration of...
 * Producer and Tech Lead, Zachary Taylor.
@@ -15,12 +17,8 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Home | Home ]]</summary><br>
 
-* [Credits](#Credits)
-
-
-
-* Credits
-* Contents
+* [Credits](#credits)
+* [Contents](#contents)
 </details>
 
 
@@ -28,7 +26,7 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Introduction | Introduction ]]</summary><br>
 
-* What is the game?
+* [What is the game?](#what-is-the-game?)
 * Genre, controls, number of players
 * A mock up of a 'screenshot'
 * A comparison 'tagline'
