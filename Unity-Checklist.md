@@ -1,7 +1,5 @@
 This page to provide check-list before building the game in unity - as in before it's ready to publish. 
 
-> This page is incomplete. The following information needs to be fulfilled.
-
 ## Scenes ##
 
 * Main Menu
