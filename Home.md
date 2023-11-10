@@ -1,6 +1,8 @@
 > This page is incomplete. The following information needs to be fulfilled.
 
-Welcome to the Crow Get It wiki!
+<img align="right" width="50%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/fae5cb8d-05cd-4955-adb8-6d4387061515">
+
+## Welcome to the Crow Get It wiki!
 
 This game project is made possible through the collaboration of...
 * Producer and Tech Lead, Zachary Taylor.
@@ -8,33 +10,44 @@ This game project is made possible through the collaboration of...
 * Design Lead, Emily Bullock.
 * Art Lead, Shiona Limerick.
 
-![Poster_with_Logo](https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/fae5cb8d-05cd-4955-adb8-6d4387061515)
-
 ## Contents ##
 
-[[ Home | Home ]]
+<details closed>
+<summary>[[ Home | Home ]]</summary><br>
 
 * Credits
 * Contents
+</details>
 
-[[ Introduction | Introduction ]]
+
+
+<details closed>
+<summary>[[ Introduction | Introduction ]]</summary><br>
 
 * What is the game?
 * Genre, controls, number of players
 * A mock up of a 'screenshot'
 * A comparison 'tagline'
 * Why would anyone play it?
+</details>
 
-[[ 5 Min Experience | 5 Min Experience ]]
+
+
+<details closed>
+<summary>[[ 5 Min Experience | 5 Min Experience ]]</summary><br>
 
 * What production/leadership roles will it need and are delegated?
 * First 5 minute experience
+</details>
+
+
 
 [[ Why play it? | Why play it? ]]
 
-* Why play it?
 
-[[ Asset List | Asset List ]]
+
+<details closed>
+<summary>[[ Asset List | Asset List ]]</summary><br>
 
 * 3D Character models
 * 3D Environmental models
@@ -42,8 +55,12 @@ This game project is made possible through the collaboration of...
 * C# Coding scripts
 * UI Art
 * Particle effects
+</details>
 
-[[ Style Guide | Style Guide ]]
+
+
+<details closed>
+<summary>[[ Style Guide | Style Guide ]]</summary><br>
 
 * Mood
 * Colour palette
@@ -51,18 +68,34 @@ This game project is made possible through the collaboration of...
 * Shape language
 * Fonts
 * Logos
+</details>
 
-[[ Production Standards | Production Standards ]]
 
-* Type here...
 
-[[ Naming Standards | Naming Standards ]]
+<details closed>
+<summary>[[ Production Standards | Production Standards ]]</summary><br>
+
+* 3D Modelling
+* Texturing
+* 3D Rigging
+* 3D Animation
+* Marketing
+</details>
+
+
+
+<details closed>
+<summary>[[ Naming Standards | Naming Standards ]]</summary><br>
 
 * Code standards
 * Commenting
 * Asset naming
+</details>
 
-[[ NPC Profiles & Quests | NPC Profiles & Quests ]]
+
+
+<details closed>
+<summary>[[ NPC Profiles & Quests | NPC Profiles & Quests ]]</summary><br>
 
 * Game introduction
 * Mush's profile
@@ -71,34 +104,51 @@ This game project is made possible through the collaboration of...
 * Choc Chip's quest
 * Queenie's profile
 * Queenie's quest
-* Unnamed Fox's profile
-* Unnamed Fox's quest
-* Unnamed Gecko's profile
-* Unnamed Gecko's quest
-* Unnamed Otter's profile
-* Unnamed Otter's quest
-* Unnamed Scarecrow profile
-* Unnamed Scarecrow quest
+* Willows's profile
+* Willow's quest
+* Raph's profile
+* Raph's quest
+* Bubble's profile
+* Bubble's quest
+* Scarecrow profile
+* Scarecrow quest
+</details>
 
-[[ Issue Tracking &amp; Bug Report | Issue Tracking &amp; Bug Report ]]
+
+
+<details closed>
+<summary>[[ Issue Tracking &amp; Bug Report | Issue Tracking &amp; Bug Report ]]</summary><br>
 
 * Applicable labels
 * Issue tracking
 * Feature requests
+</details>
 
-[[ Unity Checklist | Unity Checklist ]]
+
+
+<details closed>
+<summary>[[ Unity Checklist | Unity Checklist ]]</summary><br>
 
 * Scenes
 * Prefabs
+</details>
 
-[[ Sem 1 Post Mortem | Sem 1 Post Mortem ]]
 
-* What went well
-* What went wrong
-* What we could have done differently
 
-[[ Sem 2 PGF Post Mortem | Sem 2 PGF Post Mortem ]]
+<details closed>
+<summary>[[ Sem 1 Post Mortem | Sem 1 Post Mortem ]]</summary><br>
 
 * What went well
 * What went wrong
 * What we could have done differently
+</details>
+
+
+
+<details closed>
+<summary>[[ Sem 2 PGF Post Mortem | Sem 2 PGF Post Mortem ]]</summary><br>
+
+* What went well
+* What went wrong
+* What we could have done differently
+</details>
