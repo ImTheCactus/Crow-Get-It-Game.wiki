@@ -53,7 +53,7 @@ This game project is made possible through the collaboration of...
 * [3D Character models](asset-list#3d-character-models)
 * [3D Environmental models](asset-list#3d-environmental-models)
 * [3D Animations](asset-list#animations-including-cycles)
-* [C# Coding scripts](asset-list#c#-coding-scripts)
+* [C# Coding scripts](asset-list#c-coding-scripts)
 * [UI Art](asset-list#ui-art-including-dialogue)
 * [Particle effects](asset-list#particle-effects)
 </details>
