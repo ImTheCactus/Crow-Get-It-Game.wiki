@@ -1,5 +1,3 @@
-> This page is incomplete. The following information needs to be fulfilled.
-
 <img align="right" width="50%" src="https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/fae5cb8d-05cd-4955-adb8-6d4387061515">
 
 ## Credits ##
