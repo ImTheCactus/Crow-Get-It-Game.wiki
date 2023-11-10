@@ -63,12 +63,12 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Style Guide | Style Guide ]]</summary><br>
 
-* Mood
-* Colour palette
-* Tri limitation
-* Shape language
-* Fonts
-* Logos
+* [Mood](style-guide#mood)
+* [Colour palette](style-guide#colour-palette)
+* [Tri limitation](style-guide#tri-limitation)
+* [Shape language](style-guide#shape-language)
+* [Fonts](style-guide#fonts)
+* [Logos](style-guide#logos)
 </details>
 
 
@@ -76,11 +76,11 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Production Standards | Production Standards ]]</summary><br>
 
-* 3D Modelling
-* Texturing
-* 3D Rigging
-* 3D Animation
-* Marketing
+* [3D Modelling](production-standards#3d-modelling)
+* [Texturing](production-standards#texturing)
+* [3D Rigging](production-standards#3d-rigging)
+* [3D Animation](production-standards#3d-animation)
+* [Marketing](production-standards#marketing)
 </details>
 
 
@@ -88,9 +88,9 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Naming Standards | Naming Standards ]]</summary><br>
 
-* Code standards
-* Commenting
-* Asset naming
+* [Code standards](naming-standards#code-standards)
+* [Commenting](naming-standards#commenting)
+* [Asset naming](naming-standards#asset-naming)
 </details>
 
 
@@ -98,8 +98,8 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ NPC Profiles & Quests | NPC Profiles & Quests ]]</summary><br>
 
-* Game introduction
-* Mush's profile
+* [Game introduction](npc-profiles-quests#game-introduction)
+* [Mush's profile(npc-profiles-quests#)
 * Mush's quest
 * Choc Chip's profile
 * Choc Chip's quest
