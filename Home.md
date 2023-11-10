@@ -98,21 +98,23 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ NPC Profiles & Quests | NPC Profiles & Quests ]]</summary><br>
 
-* [Game introduction][[ NPC Profiles & Quests | NPC Profiles & Quests ]]
+* [[ Game introduction | NPC Profiles & Quests ]]
 * [Mush Summary](npc-profiles-&-quests#mush-summary)
 * [Mush's quest](npc-profiles-&-quests#mush-fetch-quest-drop-crop)
-* [Choc Chip's profile](npc-profiles-&-quests#)
-* [Choc Chip's quest](npc-profiles-&-quests#)
-* [Queenie's profile](npc-profiles-&-quests#)
-* [Queenie's quest](npc-profiles-&-quests#)
-* [Willows's profile](npc-profiles-&-quests#)
-* [Willow's quest](npc-profiles-&-quests#)
-* [Raph's profile](npc-profiles-&-quests#)
-* [Raph's quest](npc-profiles-&-quests#)
-* [Bubble's profile](npc-profiles-&-quests#)
-* [Bubble's quest](npc-profiles-&-quests#)
-* [Scarecrow profile](npc-profiles-&-quests#)
-* [Scarecrow quest](npc-profiles-&-quests#)
+* [Choc Chip's profile](npc-profiles-&-quests#choc-chip-summary)
+* [Choc Chip's quest](npc-profiles-&-quests#choc-chip-fetch-quest-funny-honey)
+* [Queenie's profile](npc-profiles-&-quests#queenie-summary)
+* [Queenie's quest](npc-profiles-&-quests#queenie-fetch-quest-bloom-gloom)
+* [Willows's profile](npc-profiles-&-quests#willow-summary)
+* [Willow's quest](npc-profiles-&-quests#willow-fetch-quest-very-berry)
+* [Raph's profile](npc-profiles-&-quests#raph-summary)
+* [Raph's quest](npc-profiles-&-quests#raph-fetch-quest-fire-worm)
+* [Bubble's profile](npc-profiles-&-quests#bubbles-summary)
+* [Bubble's quest](npc-profiles-&-quests#bubbles-fetch-quest-searchin-urchin)
+* [Scarecrow profile](npc-profiles-&-quests#scarecrow-summary)
+* [Scarecrow quest](npc-profiles-&-quests#scarecrow-fetch-quest-hay-day)
+* [Scarecrow quest](npc-profiles-&-quests#scarecrow-fetch-quest-cute-as-a-button)
+* [Scarecrow quest](npc-profiles-&-quests#scarecrow-fetch-quest-hats-off)
 </details>
 
 
@@ -120,9 +122,9 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Issue Tracking &amp; Bug Report | Issue Tracking &amp; Bug Report ]]</summary><br>
 
-* Applicable labels
-* Issue tracking
-* Feature requests
+* [Applicable labels](issue-tracking-&-bug-report#applicable-labels)
+* [Issue tracking](issue-tracking-&-bug-report#steps-for-bug-reporting)
+* [Feature requests](issue-tracking-&-bug-report#steps-for-requesting-features)
 </details>
 
 
@@ -130,8 +132,8 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Unity Checklist | Unity Checklist ]]</summary><br>
 
-* Scenes
-* Prefabs
+* [Scenes](unity-checklist#scenes)
+* [Prefabs](unity-checklist#prefabs)
 </details>
 
 
@@ -139,9 +141,9 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Sem 1 Post Mortem | Sem 1 Post Mortem ]]</summary><br>
 
-* What went well
-* What went wrong
-* What we could have done differently
+* [What went well](sem-1-post-mortem#what-went-well)
+* [What went wrong](sem-1-post-mortem#what-went-wrong)
+* [What we could have done differently](sem-1-post-mortem#what-we-could-have-done-differently)
 </details>
 
 
@@ -149,7 +151,7 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Sem 2 PGF Post Mortem | Sem 2 PGF Post Mortem ]]</summary><br>
 
-* What went well
-* What went wrong
-* What we could have done differently
+* [What went well](sem-2-pgf-post-mortem#what-went-well)
+* [What went wrong](sem-pgf-2-post-mortem#what-went-wrong)
+* [What we could have done differently](sem-2-pgf-post-mortem#what-we-could-have-done-differently)
 </details>
