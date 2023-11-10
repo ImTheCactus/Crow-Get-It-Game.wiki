@@ -27,9 +27,9 @@ This game project is made possible through the collaboration of...
 <summary>[[ Introduction | Introduction ]]</summary><br>
 
 * [What is the game?](Introduction#what-is-the-game?)
-* [Genre, controls, number of players](Introduction#Genre,-controls,-number-of-players)
-* [A mock up of a 'screenshot'](Introduction#a-mock-up-of-a-screenshot)
-* [A comparison 'tagline'](Introduction#a-comparison-tagline)
+* [Genre, controls, number of players](Introduction#Genre-controls-number-of-players)
+* [A mock up of a screenshot](Introduction#a-mock-up-of-a-screenshot)
+* [A comparison tagline](Introduction#a-comparison-tagline)
 </details>
 
 
