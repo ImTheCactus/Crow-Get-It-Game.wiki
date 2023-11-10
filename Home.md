@@ -26,7 +26,7 @@ This game project is made possible through the collaboration of...
 <details closed>
 <summary>[[ Introduction | Introduction ]]</summary><br>
 
-* [What is the game?](#what-is-the-game?)
+* [What is the game?](Introduction#what-is-the-game?)
 * Genre, controls, number of players
 * A mock up of a 'screenshot'
 * A comparison 'tagline'
