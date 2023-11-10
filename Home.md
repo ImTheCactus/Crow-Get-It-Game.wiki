@@ -2,13 +2,13 @@
 
 Welcome to the Crow Get It wiki!
 
-![Title_Screen](https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/7655f97c-b4fc-46a3-9f3c-881f226c2bf0)
-
 This game project is made possible through the collaboration of...
 * Producer and Tech Lead, Zachary Taylor.
 * Marketing Lead and Testing Lead, Jacinta Wilson.
 * Design Lead, Emily Bullock.
 * Art Lead, Shiona Limerick.
+
+![Poster_with_Logo](https://github.com/ImTheCactus/Crow-Get-It-Game/assets/128340411/fae5cb8d-05cd-4955-adb8-6d4387061515)
 
 ## Contents ##
 
@@ -92,6 +92,12 @@ This game project is made possible through the collaboration of...
 * Prefabs
 
 [[ Sem 1 Post Mortem | Sem 1 Post Mortem ]]
+
+* What went well
+* What went wrong
+* What we could have done differently
+
+[[ Sem 2 PGF Post Mortem | Sem 2 PGF Post Mortem ]]
 
 * What went well
 * What went wrong
