@@ -100,19 +100,19 @@ This game project is made possible through the collaboration of...
 
 * [Game introduction][[ NPC Profiles & Quests | NPC Profiles & Quests ]]
 * [Mush Summary](npc-profiles-&-quests#mush-summary)
-* Mush's quest](npc-profiles-&-quests#)
-* Choc Chip's profile
-* Choc Chip's quest
-* Queenie's profile
-* Queenie's quest
-* Willows's profile
-* Willow's quest
-* Raph's profile
-* Raph's quest
-* Bubble's profile
-* Bubble's quest
-* Scarecrow profile
-* Scarecrow quest
+* [Mush's quest](npc-profiles-&-quests#mush-fetch-quest-drop-crop)
+* [Choc Chip's profile](npc-profiles-&-quests#)
+* [Choc Chip's quest](npc-profiles-&-quests#)
+* [Queenie's profile](npc-profiles-&-quests#)
+* [Queenie's quest](npc-profiles-&-quests#)
+* [Willows's profile](npc-profiles-&-quests#)
+* [Willow's quest](npc-profiles-&-quests#)
+* [Raph's profile](npc-profiles-&-quests#)
+* [Raph's quest](npc-profiles-&-quests#)
+* [Bubble's profile](npc-profiles-&-quests#)
+* [Bubble's quest](npc-profiles-&-quests#)
+* [Scarecrow profile](npc-profiles-&-quests#)
+* [Scarecrow quest](npc-profiles-&-quests#)
 </details>
 
 
