@@ -30,7 +30,7 @@ This game project is made possible through the collaboration of...
 * Genre, controls, number of players
 * A mock up of a 'screenshot'
 * A comparison 'tagline'
-* Why would anyone play it?
+* [Why would anyone play it?](Introduction#why-would-anyone-play-it?)
 </details>
 
 
