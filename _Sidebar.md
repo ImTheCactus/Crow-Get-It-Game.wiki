@@ -139,3 +139,13 @@
 * [What went wrong](sem-pgf-2-post-mortem#what-went-wrong)
 * [What we could have done differently](sem-2-pgf-post-mortem#what-we-could-have-done-differently)
 </details>
+
+
+
+<details closed>
+<summary>[[ Sem 2 Post Mortem | Sem 2 Post Mortem ]]</summary><br>
+
+* [What went well](sem-2-pgf-post-mortem#what-went-well)
+* [What went wrong](sem-pgf-2-post-mortem#what-went-wrong)
+* [What we could have done differently](sem-2-pgf-post-mortem#what-we-could-have-done-differently)
+</details>
